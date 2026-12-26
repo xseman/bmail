@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/hearthlog/hearthlog-module-finance/blob/6da3b49bfe99a38c584a71c0d7f4ae197f538122/test-fixtures/airbank-payment.eml",
+    "seen": "2026-11",
+    "notes": "Fixture built by the author after real mails. The available balance is negative and a second sentence gives it with the overdraft; the model takes the first. The line \"Místo\" follows the code.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1012.00",
+            "currency": "CZK",
+            "date": "2026-11-13",
+            "account": "1000000005/3030",
+            "counterpartyAccount": "2200000004/0800",
+            "description": "Odchozí úhrada",
+            "bankReference": "100000000001",
+            "availableBalance": "-2236.83"
+        }
+    ]
+}

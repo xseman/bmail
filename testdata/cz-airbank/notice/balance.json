@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/airbank/fixtures/airbank/daily-balance.eml",
+    "seen": "2026-11",
+    "notes": "Daily balance, no movement. Names and accounts are synthetic.",
+    "transactions": []
+}

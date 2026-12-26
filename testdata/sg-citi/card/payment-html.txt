@@ -1,0 +1,19 @@
+Credit Card Transaction
+
+Dear Valued Customer,
+
+We would like to inform you that there is a charge made on your Citi Rewards Card:
+
+Account number: XXXX-XXXX-XXXX-3333
+
+Transaction date: 10/10/26
+
+Transaction time: 15:02:46
+
+Transaction amount: SGD69.00
+
+Transaction details : EXAMPLE STORE SINGAPORE SGP
+
+If you did not make this request, please call our hotline immediately.
+
+Thank you for banking with Citi.

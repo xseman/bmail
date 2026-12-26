@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Joey7500/Mobile-Finance-App/blob/75d8f431f2d2d4244edd5fcd7bb5c056efc784c6/core/domain/src/test/kotlin/io/github/joey7500/vaultflow/domain/ingest/PaymentDetailsParserTest.kt",
+    "seen": "2026-11",
+    "notes": "The author copied the wording from real mails and made the numbers up. The line \"Datum a čas platby\" is new. The balance includes the overdraft, as the sentence says.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-400.00",
+            "currency": "CZK",
+            "date": "2026-11-20T10:12:00+01:00",
+            "account": "1000000005/0800",
+            "counterpartyAccount": "2100000007/2010",
+            "message": "padel 3. 12.",
+            "availableBalance": "19880.40"
+        }
+    ]
+}

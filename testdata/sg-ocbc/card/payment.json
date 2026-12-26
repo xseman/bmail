@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Chenn02z/self-bot/blob/394317ae28706f9bffc85487d893cf6977154ebe/apps-script/Code.gs#L162",
+    "seen": "2026-11",
+    "notes": "\"Real samples\" in the test of another parser; every value is replaced here. The sentence is broken in two lines. Sender noreply@notify.ocbc.com, subject: Card Transaction Alert",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-120.50",
+            "currency": "SGD",
+            "date": "2026-11-12T10:20:00+08:00",
+            "card": "0000",
+            "counterpartyName": "TESTAIR.COM SINGAPORE SG"
+        }
+    ]
+}

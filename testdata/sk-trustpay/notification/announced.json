@@ -1,0 +1,18 @@
+{
+    "evidence": "inferred",
+    "source": "https://doc.finby.eu/",
+    "seen": "2026",
+    "notes": "the example of a transfer with the result code 2, \"there is no guarantee\" that the money comes",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "6.00",
+            "currency": "EUR",
+            "account": "4100000001",
+            "counterpartyAccount": "SK6299520000002100000017",
+            "counterpartyName": "TestAccount",
+            "reference": "1234567890",
+            "bankReference": "177001"
+        }
+    ]
+}

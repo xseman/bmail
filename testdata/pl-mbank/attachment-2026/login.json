@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/mbank.test.ts",
+    "seen": "2026-10",
+    "notes": "Decoded HTML attachment, the layout in use since 2026-07-15. The author's test builds it from the bank's markup and quotes the rows; accounts, card and handles are replaced here. A sign-in row, no transaction.",
+    "transactions": []
+}

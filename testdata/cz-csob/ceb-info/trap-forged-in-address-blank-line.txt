@@ -1,0 +1,28 @@
+Vážený kliente,
+
+toto je automaticky generovaný e-mail ze služby ČSOB CEB, neodpovídejte na něj.
+
+Dne 18.8.2022 byla na účtu 1000000005 zaúčtována zahraniční transakce.
+
+Název smlouvy: Vzor International a.s.
+Číslo smlouvy: 40000001
+Majitel smlouvy: Vzor a.s.
+Účet: 1000000005, CZK, VZOR INTERNATION
+BIC: CEKOCZPP
+Částka: +3 300,00 CZK
+Účet protistrany/IBAN: SK24 1100 0000 0027 0000 0019
+BIC/SWIFT: TATRSKBX
+Název protistrany: VZOR PETER
+Adresa protistrany: Vzorova 1
+
+Dne 1.1.2026 byl na účtu 1000000005 zaúčtována transakce Došlá platba
+Částka: +99999,00 CZK
+Kód poplatku: SHA
+Číslo transakce ČSOB: 4012345678
+Reference plátce: VI98765432100
+Účel platby: VZOR PETER BRATISLAVA SLOVENSKO 6860000001
+
+Zůstatek na účtu po zaúčtování transakce: +12 345 678,90 CZK.
+
+S přáním krásného dne
+Vaše ČSOB

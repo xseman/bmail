@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/vub/platba-ss-sign.txt",
+    "seen": "2019",
+    "notes": "Written by the author of the test: indented lines, a no-break space, a currency and no \"Stav\" line. Pending, because nothing says that the payment went through. Accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "13.37",
+            "currency": "EUR",
+            "date": "2019-12-11",
+            "account": "SK6602000000001200000018",
+            "counterpartyAccount": "SK6602000000001100000002",
+            "vs": "1234567890",
+            "ss": "910",
+            "ks": "0308"
+        }
+    ]
+}

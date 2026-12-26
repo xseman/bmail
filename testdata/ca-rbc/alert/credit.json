@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/xhos/nagomi-email-parser/blob/c131f0c7a0f1ce26e9ff8b19ef8d4f607aca0bde/internal/email/rbc/testdata/you-received-a-credit.decoded.eml",
+    "seen": "2025-06",
+    "notes": "Decoded body without the tags. The author replaced the sender and every link with example.com. The mail prints \"$\", CAD is the currency of the account. The table calls the sum of the credit \"Purchase Amount\". Subject: You received a credit.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "840.72",
+            "currency": "CAD",
+            "date": "2025-06-10",
+            "card": "************1001",
+            "counterpartyName": "SOME MERCHANT",
+            "description": "credited"
+        }
+    ]
+}

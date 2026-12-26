@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/platba-kartou.txt",
+    "seen": "2018",
+    "notes": "Card payment that raised the balance. \"Z účtu: /\" is an empty account. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1234.56",
+            "currency": "CZK",
+            "date": "2018-09-25",
+            "account": "1000000005",
+            "vs": "23456789",
+            "ss": "4545454545",
+            "ks": "3456",
+            "description": "transakce platební kartou",
+            "balance": "1234567.89"
+        }
+    ]
+}

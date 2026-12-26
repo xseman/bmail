@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/incoming-short.eml",
+    "seen": "2026-08",
+    "notes": "Neither a currency nor a date is in the text. SS is empty and KS is 0. Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "41000.00",
+            "account": "2000000018",
+            "counterpartyAccount": "2200000004/5500",
+            "vs": "20260041",
+            "message": "VZOROVA FIRMA S R O",
+            "balance": "12345.00"
+        }
+    ]
+}

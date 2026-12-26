@@ -1,0 +1,38 @@
+Příchozí platba
+Částka a měna
+150,00 CZK
+Číslo vašeho účtu
+19-1000000005/0100
+Číslo protiúčtu
+2200000004/0800
+Jméno protiúčtu
+Vzorová Firma s.r.o.
+Datum splatnosti
+02.11.2026
+Stav platby
+Zaúčtováno
+Variabilní symbol
+2026001
+Konstantní symbol
+0308
+Specifický symbol
+0
+Příchozí platba
+Částka a měna
+2 400,00 CZK
+Číslo vašeho účtu
+19-1000000005/0100
+Číslo protiúčtu
+2100000007/2010
+Jméno protiúčtu
+Druhá Firma s.r.o.
+Datum splatnosti
+02.11.2026
+Stav platby
+Zaúčtováno
+Variabilní symbol
+2026002
+Konstantní symbol
+
+Specifický symbol
+77

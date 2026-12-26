@@ -1,0 +1,15 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/fx-card.txt",
+    "seen": "2025-07",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. The card stands before the merchant. Only the foreign sum is stated.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-34.56",
+            "currency": "GBP",
+            "date": "2025-07-08T16:48:00+08:00",
+            "counterpartyName": "TEST MERCHANT GB"
+        }
+    ]
+}

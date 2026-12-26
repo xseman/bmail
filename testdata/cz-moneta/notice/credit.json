@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/MonetaBankEmailNoticeParserTest.php#L17-L40",
+    "seen": "2026-07",
+    "notes": "The own account is masked. The amount has no sign. VS stands inside \"Popis\" behind the text of the payer; the last \"VS:\" is the one of the bank. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "35000.00",
+            "currency": "CZK",
+            "date": "2026-07-01",
+            "account": "238***891",
+            "counterpartyAccount": "260000007/0300",
+            "vs": "202600001",
+            "description": "OKAMŽITÁ ÚHRADA, DOM-AVIZO:202600001 FIRMA DEMO S.R.O., VS: 202600001",
+            "balance": "64831.42",
+            "availableBalance": "64831.42"
+        }
+    ]
+}

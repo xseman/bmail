@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/ZdravkoD/toshl-integration/blob/dd91877a0a89e287c98b6227ca2b9adc720bc738/tests/run-tests.js",
+    "seen": "2026-02",
+    "notes": "Text only, sender statements@postbank.bg according to the same repository. Bulgarian sentence only, merchant replaced by the author. Thousands are separated by a space, decimals by a dot.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-4600.00",
+            "currency": "EUR",
+            "date": "2026-02-20T09:15:44+02:00",
+            "card": "XX-1234",
+            "counterpartyName": "EXAMPLE MEDICAL CENTER EOOD\\EXAMPLE MEDICAL CENTER",
+            "description": "трансакция с кредитна карта"
+        }
+    ]
+}

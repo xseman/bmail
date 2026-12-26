@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/KT-afk/finance-tracker/blob/2cf7fe792a2965b65094035e7c0a8aa67da2ff25/tests/payment-alerts.test.ts#L105",
+    "seen": "2026-09",
+    "notes": "A test of another parser, \"made-up samples in the real formats\"; the disclaimer is from the other samples. Sender unialerts@uobgroup.com. A person is found by the phone number, a company by the UEN. The same sentence is quoted from the notification of the app: https://github.com/at6pm/6pm/blob/3a39b4a6980180c69e31392ad6a79a6dd9ac8da5/packages/domain/src/capture/fixtures/world-alerts-maritime-asia.ts",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-200.00",
+            "currency": "SGD",
+            "date": "2026-09-18T17:33:00+08:00",
+            "account": "3333",
+            "counterpartyName": "TXX AXX",
+            "description": "PayNow transfer"
+        }
+    ]
+}

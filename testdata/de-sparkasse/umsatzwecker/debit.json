@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/AswinManohar/personal_finance/blob/e64f1076655a2ac5d06c4f8c37b8124a55663c77/tests/frontend/sparkasseParser.test.ts",
+    "seen": "2026-08-06",
+    "notes": "Decoded text/plain part, nested as multipart/mixed > multipart/related > text/plain, quoted-printable UTF-8. From: Kontowecker <noreply@kontowecker.de>, Subject: Ihr Umsatzwecker: 1 neuer Umsatz. The body has no date. The bank cuts the counterparty with a dot; \"Neuer Saldo\" has the shape of a movement and is not one.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1.00",
+            "currency": "EUR",
+            "account": "*1234",
+            "counterpartyName": "Mustermann.",
+            "balance": "614.93"
+        }
+    ]
+}

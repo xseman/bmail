@@ -1,0 +1,18 @@
+{
+    "evidence": "published",
+    "source": "https://cdnweb.fakturoid.cz/images/support/parovani/pairing-fio-4.png",
+    "seen": "2025",
+    "notes": "Template preview in Fio's internet banking, photographed by Fakturoid. The preview runs the text into one line, the mail has line breaks. Parts masked in the picture (account, counterparty, balance) are filled with synthetic values. Subject: Nový příjem na účtu",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "10000.00",
+            "currency": "CZK",
+            "date": "2025-01-01",
+            "account": "2800000008",
+            "counterpartyAccount": "1000000005/2010",
+            "description": "příchozí",
+            "balance": "1000000.00"
+        }
+    ]
+}

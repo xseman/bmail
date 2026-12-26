@@ -1,0 +1,12 @@
+<html><body>
+<p>Dear Customer <br><br>
+Please note there was a transaction made on your HSBC credit card. <br><br></p>
+<table width="100%" cellspacing="0" border="1"><tbody>
+<tr><td><p>Card Number</p></td><td><p>XXXX-XXXX-XXXX-0000</p></td></tr>
+<tr><td><p>Transaction Date</p></td><td><p>12/SEP/2026</p></td></tr>
+<tr><td><p>Transaction Time</p></td><td><p>10:20:30</p></td></tr>
+<tr><td><p>Transaction Amount</p></td><td><p>SGD120.50</p></td></tr>
+<tr><td><p>Description</p></td><td><p>TESTAIR10000000000001</p></td></tr>
+</tbody></table>
+<p>You can also log on to the HSBC Singapore app to view your recent transactions.</p>
+</body></html>

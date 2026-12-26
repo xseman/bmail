@@ -1,0 +1,16 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomee03/ynab-tatrabanka/blob/f119fc78be37091d609de95c41807a51ec423de6/app/email_parser.py#L162-L167",
+    "seen": "2026-06",
+    "notes": "Only the lines quoted in the docstring of the parser. The amount has a decimal dot, the account notice has a comma. Pending: \"autorizovana\" is a hold. Card and merchant are synthetic.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-11.48",
+            "currency": "EUR",
+            "date": "2026-06-30T09:17:00+02:00",
+            "card": "4330**1234",
+            "description": "VZOR 1234, Bratislava SK, dom nakup - autorizovana"
+        }
+    ]
+}

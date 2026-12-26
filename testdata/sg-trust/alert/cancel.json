@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/cancel.txt",
+    "seen": "2025-10",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. The bank releases the money of a purchase; the mail has no number of the first payment.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "90.12",
+            "currency": "SGD",
+            "date": "2025-10-18T02:08:00+08:00",
+            "counterpartyName": "TEST MERCHANT SG",
+            "description": "cancelled"
+        }
+    ]
+}

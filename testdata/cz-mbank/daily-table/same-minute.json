@@ -1,0 +1,30 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Hadatko/ha-banking/blob/b623d3d0302e1218f1668833368d6f9642e40e97/test/test_mbank.py",
+    "seen": "2024-11",
+    "notes": "Trap: two payments that agree in everything, the balance included. They are two transactions, so neither the fields nor the balance can serve as a key. The rows are from real summaries, the author of the test built the frame after the real mail; there it is also signed (smime.p7s), which is left out. The rows are written without diacritics, only names keep them. The day comes from the heading and the time from the row. Accounts and names are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-389.00",
+            "currency": "CZK",
+            "date": "2024-11-15T13:00:00+01:00",
+            "account": "10000005",
+            "counterpartyAccount": "...55555/0600",
+            "message": "VDF+LAST",
+            "description": "Odchozi platba",
+            "availableBalance": "27836.87"
+        },
+        {
+            "status": "booked",
+            "amount": "-389.00",
+            "currency": "CZK",
+            "date": "2024-11-15T13:00:00+01:00",
+            "account": "10000005",
+            "counterpartyAccount": "...55555/0600",
+            "message": "VDF+LAST",
+            "description": "Odchozi platba",
+            "availableBalance": "27836.87"
+        }
+    ]
+}

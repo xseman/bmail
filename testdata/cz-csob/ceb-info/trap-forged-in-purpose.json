@@ -1,0 +1,23 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/utok-fantom-ucel.txt",
+    "seen": "2022",
+    "notes": "Trap: a second transaction for 99 999 CZK is forged inside the text of the payer. The one balance line belongs to the one real transaction. tomaj returns \"00\" as the variable symbol, the decimals of the forged amount. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "3300.00",
+            "currency": "CZK",
+            "date": "2022-08-18",
+            "account": "1000000005",
+            "counterpartyAccount": "SK2411000000002700000019",
+            "counterpartyName": "VZOR PETER",
+            "counterpartyBank": "TATRSKBX",
+            "reference": "VI98765432100",
+            "message": "VZOR PETER BRATISLAVA SLOVENSKO 6860000001\nPoznamka: x\nDne 1.1.2026 byl na účtu 1000000005 zaúčtována transakce Došlá platba\nČástka: +99999,00 CZK",
+            "description": "zahraniční transakce",
+            "bankReference": "4012345678",
+            "balance": "12345678.90"
+        }
+    ]
+}

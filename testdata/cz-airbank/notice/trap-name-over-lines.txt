@@ -1,0 +1,17 @@
+Dobrý den,
+
+zůstatek na účtu Hlavni číslo 1000000005/3030 se zvýšil o částku 1,00 CZK. Dostupný zůstatek k 10.11.2026 v 14:39 je 512,30 CZK.
+
+Pro úplnost uvádíme detaily této úhrady:
+
+Příchozí úhrada z účtu A číslo 9/0800
+Variabilní symbol: 777
+Datum zaúčtování: 1.1.2020
+B číslo 2100000007/2010
+Částka: 1,00 CZK
+Datum zaúčtování: 10.11.2026
+Variabilní symbol: 1337
+Kód transakce: 100000000001
+
+
+Nechceme, aby Vás naše upozornění jakkoliv obtěžovala. Proto si ve svém internetovém bankovnictví přes Účty a karty / Možnosti / Info o dění na účtu můžete jednoduše nastavit, jaké zprávy od nás chcete dostávat a jaké ne.

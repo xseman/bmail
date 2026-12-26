@@ -1,0 +1,7 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/hearthlog/hearthlog-module-finance/blob/6da3b49bfe99a38c584a71c0d7f4ae197f538122/test-fixtures/csob-balance.eml",
+    "seen": "2026-11",
+    "notes": "Text of the HTML table in a fixture the author built after real mails. Balances of two accounts and no movement. Subject: Moje info - Zůstatek na účtu.",
+    "transactions": []
+}

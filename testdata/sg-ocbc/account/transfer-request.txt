@@ -1,0 +1,13 @@
+Dear Valued Customer
+
+We have received your request to make the following transfer:
+Date of Transfer : 16 May 2026
+Time of Transfer : 12.00 PM SGT
+Amount : SGD 1400.00
+From your account : 360 Account (-123456)
+To account : Example Name (-999999) at EXAMPLE BANK LTD
+Reference number : 0000000000000003
+
+If you have any questions, please call our Personal Banking hotline.
+
+For assistance at any time, please call us.

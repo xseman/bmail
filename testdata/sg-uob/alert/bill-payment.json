@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/KT-afk/finance-tracker/blob/2cf7fe792a2965b65094035e7c0a8aa67da2ff25/tests/payment-alerts.test.ts#L92",
+    "seen": "2026-09",
+    "notes": "A test of another parser, \"made-up samples in the real formats\"; the disclaimer is from the other samples. Sender unialerts@uobgroup.com. Subject: UOB Personal Internet Banking Notification Alerts",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-357.76",
+            "currency": "SGD",
+            "date": "2026-09-13T15:23:00+08:00",
+            "account": "3333",
+            "counterpartyName": "UOB Cards",
+            "description": "bill payment(s)"
+        }
+    ]
+}

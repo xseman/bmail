@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/airbank/fixtures/airbank/outgoing.eml",
+    "seen": "2026-11",
+    "notes": "The other side has no name, the payer's note is \"Zpráva pro plátce\" and is not a message for the beneficiary, and a byte order mark (U+FEFF) follows the code of the transaction. Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1.00",
+            "currency": "CZK",
+            "date": "2026-11-10",
+            "account": "1000000005/3030",
+            "counterpartyAccount": "2100000007/2010",
+            "vs": "7331",
+            "description": "Odchozí úhrada",
+            "bankReference": "100000000002",
+            "availableBalance": "511.30"
+        }
+    ]
+}

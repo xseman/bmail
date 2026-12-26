@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/ZdravkoD/toshl-integration/blob/dd91877a0a89e287c98b6227ca2b9adc720bc738/POSTBANK_SETUP.md",
+    "seen": "2025-11",
+    "notes": "Text only, sender statements@postbank.bg according to the same repository. One payment stated twice, in Bulgarian and in English; \"Successfull\" is the bank's spelling.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-665.15",
+            "currency": "BGN",
+            "date": "2025-11-07T20:03:38+02:00",
+            "card": "XX-1234",
+            "counterpartyName": "MR. BRICOLAGE SOFIA 3\\MR. BRICOLAGE SOFI",
+            "description": "трансакция с кредитна карта"
+        }
+    ]
+}

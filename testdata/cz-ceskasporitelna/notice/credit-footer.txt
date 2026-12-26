@@ -1,0 +1,15 @@
+Dobrý den,
+na účet 1000000005/0800 právě dorazila platba ve výši 100,00 Kč .
+Na účtu je nově k dispozici 3 849,50 Kč.
+Vaše Česká spořitelna
+Informace o transakci
+Datum a čas platby: 22. 11. 2026 08:05
+Směr platby: příchozí
+Číslo účtu: 1000000005/0800
+Číslo účtu protistrany: 2100000007/2010
+Název protistrany: Novák Jan
+Částka v měně transakce: 100,00 Kč
+Částka v měně účtu: 100,00 Kč
+Variabilní symbol: 20260003
+Zpráva pro příjemce: Příspěvek
+Jsme tu pro Vás

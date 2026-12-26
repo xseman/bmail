@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L390",
+    "seen": "2026-05",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. The source has lost the line breaks, here they stand before each label as in the other notices of the bank. The bank has only received the order, although the subject says processed. Sender notifications@ocbc.com, subject: We have processed your funds transfer request",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-1400.00",
+            "currency": "SGD",
+            "date": "2026-05-16T12:00:00+08:00",
+            "account": "123456",
+            "counterpartyAccount": "999999",
+            "counterpartyName": "Example Name",
+            "counterpartyBank": "EXAMPLE BANK LTD",
+            "description": "request",
+            "bankReference": "0000000000000003"
+        }
+    ]
+}

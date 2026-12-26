@@ -1,0 +1,16 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/vub/platba-odchadzajuca.txt",
+    "seen": "2020",
+    "notes": "Trap written by the author of the test: another line ends with \"Suma:\" and an amount. The placeholders SK1, SK2 and \"Stav: ok\" are replaced by synthetic accounts and the real status.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1.00",
+            "date": "2020-01-01",
+            "account": "SK6602000000001200000018",
+            "counterpartyAccount": "SK6602000000001100000002",
+            "vs": "10"
+        }
+    ]
+}

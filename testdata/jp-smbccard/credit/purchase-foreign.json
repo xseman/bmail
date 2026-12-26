@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/hirame6548/kakeibo-agent-template/blob/fff7aff30708f18e3bb4ef3befff0fd5aca416ac/test/parsers.test.js#L47",
+    "seen": "2026-10",
+    "notes": "The same test with a sum in another currency. The parser says that a real mail has no space between the number and the currency. Sender statement@vpass.ne.jp, subject: ご利用のお知らせ【三井住友カード】",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-12.50",
+            "currency": "USD",
+            "date": "2026-01-02T12:34:00+09:00",
+            "counterpartyName": "テスト商店",
+            "description": "買物"
+        }
+    ]
+}

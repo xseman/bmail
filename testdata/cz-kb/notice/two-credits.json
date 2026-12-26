@@ -1,0 +1,32 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/foresi/foresi/blob/800a66033cd436fee65a6f8babf415c58594f7f6/tests/Fixtures/Banking/kb/two-payments.eml",
+    "seen": "2026-11",
+    "notes": "Labels are from a real outgoing notice, which the source describes; the values and the credit are not. In the mail the pairs are cells of an HTML table, an English copy of the block follows and a PDF is attached. Two payments in one mail.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "150.00",
+            "currency": "CZK",
+            "date": "2026-11-02",
+            "account": "19-1000000005/0100",
+            "counterpartyAccount": "2200000004/0800",
+            "counterpartyName": "Vzorová Firma s.r.o.",
+            "vs": "2026001",
+            "ks": "0308",
+            "description": "Příchozí platba"
+        },
+        {
+            "status": "booked",
+            "amount": "2400.00",
+            "currency": "CZK",
+            "date": "2026-11-02",
+            "account": "19-1000000005/0100",
+            "counterpartyAccount": "2100000007/2010",
+            "counterpartyName": "Druhá Firma s.r.o.",
+            "vs": "2026002",
+            "ss": "77",
+            "description": "Příchozí platba"
+        }
+    ]
+}

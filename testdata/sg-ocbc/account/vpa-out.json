@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L379",
+    "seen": "2026-11",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. The line breaks are from the test of KT-afk/finance-tracker. The clock has 24 hours and PM. Sender notifications@ocbc.com, subject: You have sent money to EXAMPLE FX PTE LTD via PayNow-VPA UEN",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1000.00",
+            "currency": "SGD",
+            "date": "2026-11-02T18:39:00+08:00",
+            "account": "123456",
+            "counterpartyName": "EXAMPLE FX PTE LTD",
+            "reference": "P0000"
+        }
+    ]
+}

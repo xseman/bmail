@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/nicholaslimck/actual-transaction-automation/blob/3d1d3aa987549615a2c99c4506fda6da42c56cea/tests/test_dbs.py#L256",
+    "seen": "2026-10",
+    "notes": "A test of another parser, the values are replaced here again. Sender ibanking.alert@dbs.com. The day has no year, so the movement has no date. The address of the payee stands on the line of its name, nothing divides them.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-200.00",
+            "currency": "SGD",
+            "account": "3333",
+            "counterpartyName": "TEST BROKER PTE. LTD. 1 TEST STREET #01-01 TEST TOWER SINGAPORE 000000",
+            "reference": "10000000000001t0Test0te0ttesTESTT0Te",
+            "description": "GIRO deduction",
+            "bankReference": "SGA00000TEST0001"
+        }
+    ]
+}

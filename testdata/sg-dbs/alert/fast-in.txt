@@ -1,0 +1,6 @@
+Transaction Ref: IEBGPP00000000001
+Dear Customer,
+You have received SGD 1500.00 via FAST transfer on 14 Nov 2025 09:16 SGT.
+From: EXAMPLE PERSON
+To: Your DBS/ POSB account ending 7777
+Didn’t expect these funds?

@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/pko.test.ts",
+    "seen": "2026-10",
+    "notes": "Decoded HTML body, sender powiadomienia@pkobp.pl. The author's test keeps the bank's markup and replaces the values. The mail prints no date, the parser has to take it from the Date header, which the source does not show. Layout until December 2026. The message holds two more amounts that are not the movement, one of them with a non-breaking space in the thousands.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1300.00",
+            "currency": "PLN",
+            "account": "12..3456",
+            "counterpartyName": "JAN KOWALSKI",
+            "message": "FX100000001 EUR/PLN 4.3575  1 300,00 PLN -298,34 EUR",
+            "description": "Wymiana w kantorze - uznanie",
+            "balance": "1319.13"
+        }
+    ]
+}

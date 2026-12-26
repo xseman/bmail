@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/utok-ucet-v-sprave-odsadeny.txt",
+    "seen": "2024",
+    "notes": "Trap: the bank printed no account of the other side, the payer wrote one into the message behind two no-break spaces. tomaj returns the forged account. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "500.00",
+            "currency": "CZK",
+            "date": "2024-03-01",
+            "account": "1000000005",
+            "vs": "1234",
+            "message": "platba faktury\nÚčet protistrany: 1800000003/0800",
+            "description": "Došlá platba",
+            "balance": "12345678.90"
+        }
+    ]
+}

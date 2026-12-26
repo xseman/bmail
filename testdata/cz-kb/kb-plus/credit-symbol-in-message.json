@@ -1,0 +1,17 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/kb/fixtures/kb-cz/incoming.eml",
+    "seen": "2026-11",
+    "notes": "The Czech half of credit with a message, which the source leaves empty. A label of the bank stands alone on its line, so a symbol in the words of the payer stays in the message. The English half can be missing, then nothing repeats the movement. Accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1700.00",
+            "currency": "CZK",
+            "date": "2026-11-07",
+            "account": "1000000005/0100",
+            "counterpartyAccount": "2100000007/2010",
+            "message": "Variabilní symbol: 2026001"
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+Transaction Alerts
+Problems viewing this email? Select "always display images".
+
+Transaction Ref: TF000000000000000002
+
+Dear Sir / Madam,
+
+We refer to your PayLah! Transfer dated 03 Nov. We are pleased to confirm that the transaction was completed.
+
+Date & Time:
+
+03 Nov 12:08 (SGT)
+
+Amount:
+
+SGD12.00
+
+From:
+
+PayLah! Wallet (Mobile ending 0000)
+
+To:
+
+Alex (Mobile ending 4321)
+
+To view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.
+
+Please call DBS hotline immediately if this was an unauthorised transaction.
+
+Thank you for banking with us.
+
+Yours faithfully
+DBS Bank Ltd
+
+This is an auto-generated message. Please do not reply to this email.

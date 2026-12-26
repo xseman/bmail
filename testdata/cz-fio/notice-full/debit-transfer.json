@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/outgoing-transfer.eml",
+    "seen": "2026-11",
+    "notes": "The other side has no name. Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-2768.00",
+            "currency": "CZK",
+            "date": "2026-11-06T14:08:00+01:00",
+            "account": "2000000018",
+            "counterpartyAccount": "2300000001/5500",
+            "message": "Ošetření psa Ace",
+            "description": "Bezhotovostní platba",
+            "bankReference": "10000000003",
+            "balance": "51577.67"
+        }
+    ]
+}

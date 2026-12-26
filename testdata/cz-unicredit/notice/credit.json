@@ -1,0 +1,19 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/UnicreditBankEmailNoticeParserTest.php#L18-L42",
+    "seen": "2026-05",
+    "notes": "A comma in thousands and a decimal dot in a Czech text. VS is padded with zeros to ten digits, the empty SS keeps its label, an empty prefix of the account is \"0-\". The test gives sender, subject and time apart from the body, they are put into headers here. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "20546.00",
+            "currency": "CZK",
+            "date": "2026-05-25T13:02:31+02:00",
+            "account": "1000000005",
+            "counterpartyAccount": "0-980000005/0600",
+            "counterpartyName": "PLÁTCE DEMO s.r.o.",
+            "vs": "0002026017",
+            "message": "Faktura 2026017"
+        }
+    ]
+}

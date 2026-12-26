@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/kb/fixtures/kb-cz/incoming.eml",
+    "seen": "2026-11",
+    "notes": "The HTML is reduced to its tags and text: styles, images, links, attributes and the invisible filler after the preheader are removed, 86 kB in the mail. The payment is stated twice, in Czech and then in English, and is one transaction; the English date is month-day-year. The mail has no status of the payment, \"Přijali jsme\" is read as booked. The labels of the message and of the symbols stay when they are empty. The sender domain is kbinfo.cz. Accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1700.00",
+            "currency": "CZK",
+            "date": "2026-11-07",
+            "account": "1000000005/0100",
+            "counterpartyAccount": "2100000007/2010"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/hearthlog/hearthlog-module-finance/blob/6da3b49bfe99a38c584a71c0d7f4ae197f538122/test-fixtures/csas-balance.eml",
+    "seen": "2026-12",
+    "notes": "Daily balance on one line, no movement. The author made the numbers up.",
+    "transactions": []
+}

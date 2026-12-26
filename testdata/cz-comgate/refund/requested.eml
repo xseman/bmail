@@ -1,0 +1,22 @@
+From: "Comgate" <payments@comgate.cz>
+Subject: Platba - testovaci-obchod.example - Refundace
+To: "testovaci-obchod.example" <obchod@testovaci-obchod.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Dobrý den,
+
+z obchodu testovaci-obchod.example byla zadána refundace ve výši 10,00 Kč.
+
+Detaily o refundaci:
+
+Datum žádosti: 5.5.2022 10:51:33
+Comgate ID: AB12-CD34-EF56
+ID od klienta: 1000001
+VS platby: 400000001
+Refundaci zadal: Comgate
+
+S přáním hezkého dne,
+
+Comgate

@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/nicholaslimck/actual-transaction-automation/blob/3d1d3aa987549615a2c99c4506fda6da42c56cea/tests/test_hsbc.py#L16",
+    "seen": "2026-09",
+    "notes": "\"Real alert, verbatim field values\" in the test of another parser; every value is replaced here. HTML-only mail. The merchant has the number of the booking behind its name, nothing divides them. Sender HSBC.Bank.Singapore.Limited@notification.hsbc.com.hk, subject: Transaction Alerts  (Credit Card)",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-120.50",
+            "currency": "SGD",
+            "date": "2026-09-12T10:20:30+08:00",
+            "card": "XXXX-XXXX-XXXX-0000",
+            "counterpartyName": "TESTAIR10000000000001"
+        }
+    ]
+}

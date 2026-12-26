@@ -1,0 +1,8 @@
+Příjem na kontě: 2000000018
+Částka: 20,00
+VS:
+Zpráva příjemci: VZORtest
+Aktuální zůstatek: 1 703,36
+Protiúčet: 520700-2100000007/8360
+SS:
+KS:

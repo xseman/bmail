@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-vub-eplatby-module/blob/dd4be9e77e86498bf89bb6e024f35c9694ea53a3/docs/vub.eml",
+    "seen": "2019",
+    "notes": "The payment is only in out.zip. The published archive has the letters with diacritics already replaced by U+FFFD, two for \"úč\", and it is kept so here; a parser must match the labels without them. The published archive is not encrypted and was packed in 2020, so the publisher repacked it; the contract asks for a password or PGP. The source shows the sender as example.com, the address is from VubMailConfirmationCommand.php. Accounts, symbols and SIGN are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "13.37",
+            "date": "2019-12-11",
+            "account": "SK0602000000003142860173",
+            "counterpartyAccount": "SK1002000000001984100526",
+            "vs": "2918700417",
+            "ss": "910",
+            "ks": "0308"
+        }
+    ]
+}

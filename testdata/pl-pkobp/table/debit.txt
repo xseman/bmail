@@ -1,0 +1,14 @@
+<html><head><meta charset="utf-8"></head><body><table><tr><td>
+    <span><strong>Obciążenie konta</strong></span></td></tr><tr><td><span>
+      Dzień dobry,<br>
+ <br>
+ Twoje konto 12..3456 zostało obciążone kwotą             <strong>-1300,00 PLN</strong>,            w tym:<br>
+ <br>
+ -1300,00 PLN Przelew z konta, odbiorca: POKOJ&nbsp;, tytuł: ANNA NOWAK / CZYNSZ / PAZDZIERNIK 2026<br>
+ <br>
+ <br>
+ Stan            konta po operacji: +19,13 PLN<br>
+ <br>
+ Więcej informacji o tej transakcji znajdziesz w aplikacji mobilnej.<br>
+ Z pozdrowieniami<br>
+ PKO Bank Polski</span></td></tr></table></body></html>

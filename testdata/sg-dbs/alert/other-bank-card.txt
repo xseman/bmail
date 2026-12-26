@@ -1,0 +1,7 @@
+Transaction Ref: 10000000000000000001
+
+You've successfully made a payment for your other bank's credit card.
+Date and Time: 02 Jun 16:00 (SGT)
+Amount: SGD 100.00
+From: DBS Savings Plus Account (A/C ending 0000)
+To: Other bank's card ending 1234

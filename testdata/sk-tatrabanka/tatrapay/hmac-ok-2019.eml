@@ -1,0 +1,10 @@
+From: b-mail@tatrabanka.sk
+To: platby@example.com
+Message-ID: <1.1.1@psmsgw>
+Subject: e-commerce
+Date: Wed, 11 Dec 2019 07:42:04 +0100 (CET)
+MIME-Version: 1.0
+Content-Type: text/plain; charset="ISO-8859-2"
+Content-Transfer-Encoding: 7bit
+
+AMT=34.90 CURR=978 VS=9900000001 SS=123 CS=0308 RES=OK TID=40000001 TIMESTAMP=11122019060000 HMAC=7806027bf1ddb51026f290ce2f15080943a4d12345ba8e4200cef0e53df4cd80b0 ECDSA_KEY=1 ECDSA=30450220133635af9986b123e1d63ebe11ea8305015e0b6dfdd9f5ad33d71e8440245a76022100e5b55f34c11df510740ec8eff1b74d5f43e1dd64242502e8995853dc7ff53df8

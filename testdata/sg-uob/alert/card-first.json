@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L174",
+    "seen": "2026-10",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. Sender unialerts@uobgroup.com, subject: UOB - First transaction made on your card",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-33.80",
+            "currency": "SGD",
+            "date": "2026-10-18",
+            "card": "4444",
+            "counterpartyName": "Example Taxi Pte Ltd"
+        }
+    ]
+}

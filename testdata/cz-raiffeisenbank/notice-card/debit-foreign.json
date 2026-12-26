@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/RaiffeisenbankEmailNoticeParserTest.php#L124-L147",
+    "seen": "2026-08",
+    "notes": "Card payment in EUR on a CZK account. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1234.56",
+            "currency": "CZK",
+            "originalAmount": "-49.99",
+            "originalCurrency": "EUR",
+            "date": "2026-08-19T04:41:00+02:00",
+            "account": "1000000005/5500",
+            "card": "123456XXXXXX7890",
+            "counterpartyName": "DEMO SOFTWARE; PRAHA; CZE",
+            "ks": "1178",
+            "description": "Platba kartou",
+            "availableBalance": "98765.43"
+        }
+    ]
+}

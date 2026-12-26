@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/nicholaslimck/actual-transaction-automation/blob/3d1d3aa987549615a2c99c4506fda6da42c56cea/tests/test_dbs.py#L339",
+    "seen": "2026-09",
+    "notes": "A test of another parser, the values are replaced here again. Sender ibanking.alert@dbs.com. The day has no year, so the movement has no date. Nothing stands between the day and the time.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-500.00",
+            "currency": "SGD",
+            "account": "3333",
+            "counterpartyAccount": "4444",
+            "counterpartyName": "Test Person",
+            "description": "Funds Transfer to Other DBS/POSB account",
+            "bankReference": "FT260930MB00000001"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka-cardpay/hmac-comfortpay-fail-bez-tres.txt",
+    "seen": "2016",
+    "notes": "Refused, TRES is missing too. Without it the text looks the same as a refused CardPay. TIMESTAMP is UTC. HMAC and ECDSA are made up by the author of the test and do not verify.",
+    "transactions": [
+        {
+            "status": "rejected",
+            "amount": "4.99",
+            "currency": "EUR",
+            "date": "2020-03-27T13:17:40+01:00",
+            "vs": "5555534283"
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+From: kontakt@mbank.cz
+To: platby@example.com
+Subject: =?utf-8?q?mBank_=E2=80=93_Email_Push?=
+Date: Mon, 16 Nov 2026 06:32:11 +0100
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dobrý den,
+
+V příloze Vám zasíláme souhrn operací na Vašem účtu za předchozí den.
+
+--b1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: attachment; filename="E-MAIL PUSH 15.11.2026.html"
+
+<html><head><META http-equiv=3D"Content-Type" content=3D"text/html;charset=
+=3Dutf-8"><title>E-mail Push</title></head><body><table><tr><td>V=C3=A1=C5=
+=BEen=C3=BD kliente, pos=C3=ADl=C3=A1me p=C5=99ehled proveden=C3=BDch opera=
+c=C3=AD na =C3=BA=C4=8Dtu.</td></tr></table><table><tr valign=3D"top" heigh=
+t=3D"60"><td align=3D"left" class=3D"znaki"><strong>E-mailov=C3=A1 notifika=
+ce ze dne: </strong>15.11.2026</td></tr><tr><td><table><tr class=3D"head"><=
+td><center><nobr>=C4=8Cas operace</nobr><br />(HH:MM)</center></td><td><cen=
+ter>Obsah informace</center></td></tr>
+<tr><td class=3D"data" align=3D"center" style=3D"border: 2px solid #dcddde;=
+">
+  <nobr>11:16</nobr>
+</td>
+<td class=3D"data" style=3D"border: 2px solid #dcddde;">mBank: Prich. okamz=
+ita platba od, z ...33333/0600 castka 600,00 CZK; na uc. 10000005 ; dispo: =
+20728,71 CZK.</td></tr>
+<tr><td class=3D"data" align=3D"center" style=3D"border: 2px solid #dcddde;=
+">
+  <nobr>18:28</nobr>
+</td>
+<td class=3D"data" style=3D"border: 2px solid #dcddde;">mBank: Z Vaseho uc.=
+ 10000005 odeslo: 84,00 CZK AV: VZOROVE PEK...; Dostup.zust:18702,71 CZK; V=
+last.prostr: 13702,71 CZK.</td></tr>
+</table></td></tr></table></body></html>
+
+--b1--

@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka/odchadzajuca-platba-mala-3.txt",
+    "seen": "2015",
+    "notes": "Accounts and symbols are synthetic, the test already had made-up values. The reference is a bare number. tomaj returns it as the variable symbol; here it stays in reference, since the bank did not mark it as VS.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-2.20",
+            "currency": "EUR",
+            "date": "2015-01-12T12:11:00+01:00",
+            "account": "SK2411000000002600000003",
+            "counterpartyAccount": "1100/000000-2600000118",
+            "reference": "2015000001",
+            "description": "CCINT 1100/000000-2600000118",
+            "balance": "32.52",
+            "availableBalance": "32.52"
+        }
+    ]
+}

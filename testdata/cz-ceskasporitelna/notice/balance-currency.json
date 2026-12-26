@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/vichpetr/rodinne-finance/blob/1f12d7530ba887a1588698bf6bd369a9f3979a08/apps/web/test/statements/fixtures.ts#L1875-L1879",
+    "seen": "2026-12",
+    "notes": "Daily balance of an account in dollars with a prefix of zeros, no movement. The source replaced the values.",
+    "transactions": []
+}

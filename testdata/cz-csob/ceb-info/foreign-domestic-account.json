@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/zahranicna-platba-2700.txt",
+    "seen": "2024",
+    "notes": "Called a foreign transaction, with a domestic account and a message in place of the purpose. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "2700.00",
+            "currency": "CZK",
+            "date": "2024-01-31",
+            "account": "1000000005",
+            "counterpartyAccount": "2200000004/2700",
+            "counterpartyName": "VZOR CZECH REPUBLIC",
+            "message": "3700000001",
+            "description": "zahraniční transakce",
+            "balance": "12345678.90"
+        }
+    ]
+}

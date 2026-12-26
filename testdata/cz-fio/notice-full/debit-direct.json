@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/direct-debit.eml",
+    "seen": "2026-09",
+    "notes": "Direct debit. The other account has nine digits. Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-602.00",
+            "currency": "CZK",
+            "date": "2026-09-24T00:13:00+02:00",
+            "account": "2000000018",
+            "counterpartyAccount": "270000000/0300",
+            "vs": "1000000042",
+            "ks": "0308",
+            "message": "0 0 000000000000042",
+            "description": "Inkaso",
+            "bankReference": "10000000005",
+            "balance": "50475.67"
+        }
+    ]
+}

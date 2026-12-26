@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/pko.test.ts",
+    "seen": "2026-12",
+    "notes": "Decoded HTML body, sender powiadomienia@pkobp.pl. The author's test keeps the bank's markup and replaces the values. The mail prints no date, the parser has to take it from the Date header, which the source does not show. Layout since December 2026. A hold: the amount is printed without a sign.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-74.20",
+            "currency": "PLN",
+            "account": "12..3456",
+            "description": "Płatność BLIK - internet",
+            "balance": "310.05"
+        }
+    ]
+}

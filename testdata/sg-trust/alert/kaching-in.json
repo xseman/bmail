@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/kaching-in.txt",
+    "seen": "2025-07",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. The other side is a bank and an account, no name.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "67.89",
+            "currency": "SGD",
+            "date": "2025-07-06T16:59:00+08:00",
+            "counterpartyAccount": "0000",
+            "counterpartyBank": "TEST BANK"
+        }
+    ]
+}

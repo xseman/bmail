@@ -1,0 +1,23 @@
+<div class="__body-layout"><table cellpadding="0" cellspacing="0" border="0" bgcolor="#f5f5f5" class="dark-mail" style="width:100%;"><tbody><tr><td align="center" style="padding:24px 12px;"><table cellpadding="0" cellspacing="0" border="0" width="600" class="fluid">
+<tbody><tr><td><table cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" class="fluid card first-card" style="width: 600px;">
+<tbody><tr><td class="logo-white" style="padding:0;"></td></tr>
+<tr><td class="hero-surface"><table cellpadding="0" cellspacing="0" border="0" class="hero-gradient" width="100%"><tbody><tr><td class="hero-pad" style="padding: 32px;">
+<h2 class="hero-title dark-text" style="margin:0 0 10px; font-size:40px;">
+					Dzień dobry,
+                </h2>
+<p class="dark-text" style="margin:0; font-size:16px;"><br>na Twoje konto 12..3456 wpłynęła kwota <strong>+35,50 PLN</strong>, w tym:<br><br>+35,50 PLN Przelew na telefon - odebrany, nadawca: EWA WISNIEWSKA , tytuł: ZA KINO<br><br>Stan konta po transakcji: +85,50 PLN<br><br>Więcej informacji o tej transakcji znajdziesz w aplikacji mobilnej i serwisie internetowym PKO lub w naszych oddziałach.<br><br>Z pozdrowieniami<br><br>PKO Bank Polski</p>
+</td></tr></tbody></table></td></tr>
+</tbody></table></td></tr>
+<tr><td style="padding-top:16px;"><table cellpadding="0" cellspacing="0" border="0" class="hero-fluid" style="width: 600px;">
+<tbody><tr><td class="pad dark-text" style="padding:32px;">
+<p class="dark-muted">E-mail został wygenerowany automatycznie, prosimy na niego nie odpowiadać.</p>
+<p class="dark-text">Infolinia 24h na dobę, 7 dni w tygodniu</p>
+<p><a href="tel:800302302" class="dark-text">800 302 302</a></p>
+<p class="dark-muted">Opłata zgodna ze stawką operatora.</p>
+</td></tr>
+</tbody></table></td></tr>
+<tr><td align="center" style="padding:24px 0;">
+                                PKO Bank Polski
+                            </td></tr>
+</tbody></table></td></tr></tbody></table>
+</div>

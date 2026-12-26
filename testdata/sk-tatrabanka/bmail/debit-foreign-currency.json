@@ -1,0 +1,21 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka/odchadzajuca-platba.txt",
+    "seen": "2015",
+    "notes": "Accounts and symbols are synthetic, the test already had made-up values. The movement is in USD and the balances in EUR. One currency covers amount and balances in the model, so the balances are left out. KS has ten digits, the payer typed it.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1243.29",
+            "currency": "USD",
+            "date": "2015-01-16T12:11:00+01:00",
+            "account": "SK2411000000002600000003",
+            "counterpartyAccount": "1100/000000-2600000118",
+            "vs": "2015000001",
+            "ss": "9000000001",
+            "ks": "5400000001",
+            "reference": "/VS2015000001/SS9000000001/KS5400000001",
+            "description": "CCINT 1100/000000-2600000118"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/dbs/card-purchase-1.txt",
+    "seen": "2026-11",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\"; the text of its HTML body, the empty lines are fewer. Sender ibanking.alert@dbs.com. The reference is masked in the source, its shape is from the test of lunchsync-sg. A card payment, although the bank writes \"completed\"; the year is only in the sentence.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-18.90",
+            "currency": "SGD",
+            "date": "2026-11-27T23:54:00+08:00",
+            "card": "6640",
+            "counterpartyName": "SAMPLE RAMEN-TAMPINES",
+            "description": "card transaction",
+            "bankReference": "SP0000000000000000003333"
+        }
+    ]
+}

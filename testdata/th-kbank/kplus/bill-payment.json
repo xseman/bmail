@@ -1,0 +1,19 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/leprechaun/kbank-email-notifications-lambda/blob/de968889d7ff7612d9eef70f47d7e2f63ff59879/notifications/1g2m8hunev8o8iv9um01slul1vn71nl96v65oog1",
+    "seen": "2026-11",
+    "notes": "Whole mail, values replaced by the author, Message-Id replaced here. Every field is printed twice, in Thai and in English. The subject says \"Bill Payment\", the body \"Payment\". References 1 and 2 are replaced here.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-94.00",
+            "currency": "THB",
+            "date": "2026-11-28T17:38:47+07:00",
+            "account": "xxx-x-x0000-x",
+            "counterpartyName": "EXAMPLE TRANSIT",
+            "description": "Payment",
+            "bankReference": "016332273847CPM12349",
+            "availableBalance": "1234.56"
+        }
+    ]
+}

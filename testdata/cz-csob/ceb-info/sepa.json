@@ -1,0 +1,24 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/zahranicna-platba-sepa.txt",
+    "seen": "2022",
+    "notes": "SEPA credit in EUR booked on a CZK account, with the rate. \"Identifikace\" and the purpose have the same number. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "3581.70",
+            "currency": "CZK",
+            "originalAmount": "150.00",
+            "originalCurrency": "EUR",
+            "date": "2022-08-18",
+            "account": "1000000005",
+            "counterpartyAccount": "NL31ABNA1234567890",
+            "counterpartyName": "VZOR SRS",
+            "reference": "CT12345678901234",
+            "message": "23456789",
+            "description": "SEPA převod",
+            "bankReference": "9876543210",
+            "balance": "1234567.89"
+        }
+    ]
+}

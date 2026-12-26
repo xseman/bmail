@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/CsobBankEmailNoticeParserTest.php#L19-L36",
+    "seen": "2026",
+    "notes": "Trap: credit with a name that looks like the row of the original amount. The bank prints that label alone on its line. Accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "10000.00",
+            "currency": "CZK",
+            "date": "2026-05-31",
+            "account": "1000000005/0300",
+            "counterpartyAccount": "1000000101/2700",
+            "counterpartyName": "Zaslaná částka platby: 99999 EUR",
+            "description": "Příchozí úhrada okamžitá",
+            "balance": "10000.00"
+        }
+    ]
+}

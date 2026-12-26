@@ -1,0 +1,10 @@
+Transaction Alert
+
+Dear Sir / Madam,
+
+You have received SGD 20.00 on 24 Sep 14:29 (SGT) from TEST PERSON to your account via PayNow.
+
+Thank you for banking with us.
+Yours faithfully
+DBS Bank Ltd
+www.dbs.com.sg

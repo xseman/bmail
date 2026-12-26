@@ -1,0 +1,15 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/card-overseas-gmt.txt",
+    "seen": "2025-07",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. The time zone is printed as GMT+08:00 and stands behind the card.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-99.99",
+            "currency": "SGD",
+            "date": "2025-07-25T00:02:00+08:00",
+            "counterpartyName": "TEST MERCHANT DE"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-sk/viac-transakcii.txt",
+    "seen": "2019",
+    "notes": "Two transactions in one mail and between them a line that starts like a heading and is not one. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "100.00",
+            "currency": "EUR",
+            "date": "2019-09-06",
+            "account": "SK2975000000003000000004"
+        },
+        {
+            "status": "booked",
+            "amount": "200.00",
+            "currency": "EUR",
+            "date": "2019-09-07",
+            "account": "SK4375000000004000000009"
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+# The samples keep the bytes of the mail, line ends and charset included.
+testdata/** -text

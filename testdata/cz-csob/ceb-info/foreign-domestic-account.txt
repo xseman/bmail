@@ -1,0 +1,19 @@
+Vážený kliente,
+
+toto je automaticky generovaný e-mail ze služby ČSOB CEB, neodpovídejte na něj.
+
+Dne 31.1.2024 byla na účtu 1000000005 zaúčtována zahraniční transakce.
+
+Název smlouvy: Vzor International a.s.
+Číslo smlouvy: 40000001
+Majitel smlouvy: Vzor a.s.
+Účet: 1000000005, CZK, VZOR INTERNATION
+Částka: +2 700,00 CZK
+Účet protistrany: 2200000004/2700
+Název protistrany: VZOR CZECH REPUBLIC
+Zpráva příjemci: 3700000001
+
+Zůstatek na účtu po zaúčtování transakce: +12 345 678,90 CZK.
+
+S přáním krásného dne
+Vaše ČSOB

@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/uob-sg/funds-transfer-out.txt",
+    "seen": "2026-03",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender contains \"unialerts\". \"made/scheduled\" does not say that the money left, so the transfer is pending.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-500.00",
+            "currency": "SGD",
+            "date": "2026-03-24T09:34:00+08:00",
+            "account": "0000",
+            "counterpartyAccount": "0000",
+            "counterpartyBank": "TEST BANK",
+            "description": "funds transfer(s)"
+        }
+    ]
+}

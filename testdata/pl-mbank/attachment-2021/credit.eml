@@ -1,0 +1,177 @@
+Message-ID: <00000000000000000000000000000001@mbank.pl>
+MIME-Version: 1.0
+Date: Sat, 08 May 2021 07:45:59 +0200
+Content-Type: multipart/signed; charset=iso-8859-2; boundary="------------050909040207010904090704";
+ protocol="application/pkcs7-signature";
+ micalg=sha256
+X-Priority: 3 (Normal)
+Subject: mBank - powiadomienie e-mail
+X-Mailer: BRE MassMailer
+From: mBank <kontakt@mbank.pl>
+Reply-To: kontakt@mbank.pl
+Errors-To: 
+To: USER@EXAMPLE.COM
+X-MS-Has-Attach: yes
+
+--------------050909040207010904090704
+Content-Type: multipart/mixed; boundary="------------050609090100050404010709";
+ micalg=sha256
+
+--------------050609090100050404010709
+Content-Type: multipart/alternative; boundary="------------090509050000000006060709"
+
+--------------090509050000000006060709
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=iso-8859-2; format=flowed
+
+
+Witamy,
+=20
+w za=B3=B1czeniu przesy=B3amy dzienny wykaz operacji i zdarze=F1 obj=EAtych=
+ powiadomieniem e-mailowym.
+
+
+
+Pozdrawiamy,
+Zesp=F3=B3 mBanku
+
+mBank S.A. z siedzib=B1 w Warszawie, ul. Prosta 18, 00-850 Warszawa, www.mB=
+ank.pl, e-mail: kontakt@mBank.pl. S=B1d Rejonowy dla m. st. Warszawy XIII W=
+ydzia=B3 Gospodarczy Krajowego Rejestru S=B1dowego, KRS 0000025237, NIP: 52=
+6-021-50-88. Kapita=B3 zak=B3adowy (op=B3acony w ca=B3o=B6ci) wed=B3ug stan=
+u na 01.01.2021 r. wynosi 169.468.160 z=B3otych.
+
+
+  =20
+--------------090509050000000006060709
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=iso-8859-2
+
+<HTML>
+  <HEAD>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Diso-8=
+859-2" />
+    <TITLE>mBank</TITLE>
+  </HEAD>
+  <BODY>
+Witamy,<br /><br />=20
+w za=B3=B1czeniu przesy=B3amy dzienny wykaz operacji i zdarze=F1 obj=EAtych=
+ powiadomieniem e-mailowym. <br /><br /><br />
+Pozdrawiamy,<br />
+Zesp=F3=B3 mBanku
+<br /><br /><font size=3D"-2">
+mBank S.A. z siedzib=B1 w Warszawie, ul. Prosta 18, 00-850 Warszawa, www.mB=
+ank.pl, e-mail: kontakt@mBank.pl. S=B1d Rejonowy dla m. st. Warszawy XIII W=
+ydzia=B3 Gospodarczy Krajowego Rejestru S=B1dowego, KRS 0000025237, NIP: 52=
+6-021-50-88. Kapita=B3 zak=B3adowy (op=B3acony w ca=B3o=B6ci) wed=B3ug stan=
+u na 01.01.2021 r. wynosi 169.468.160 z=B3otych.
+</font></BODY>
+</HTML>
+--------------090509050000000006060709--
+
+--------------050609090100050404010709
+Content-Type: text/html; name="Powiadomienie e-mail z 2021-05-07.htm"
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: attachment; filename="Powiadomienie e-mail z 2021-05-07.htm"
+
+<html>
+  <head>
+    <title>Powiadomienie e-mail</title>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Diso-8=
+859-2" />
+    <style type=3D"text/css">
+BODY{font-weight: normal;
+     font-family: Verdana, Arial, Helvetica, sans-serif;
+     font-size: 8pt;}
+TD{font-size: 8pt;}
+=2Eznaki {font-size: 10pt;}
+=2Edata {color: Black;}
+=2Ehead{font-weight: bold;}
+TR.head {background-color: #EDEDED;}
+</style>
+  </head>
+  <body leftmargin=3D"20" rightmargin=3D"0" topmargin=3D"0" bottommargin=3D=
+"0" bgcolor=3D"White">
+    <div align=3D"left">
+      <table cellpadding=3D"0" cellspacing=3D"0" width=3D"600">
+        <tr valign=3D"top">
+          <td>mBank S.A. <br /> Bankowo=B6=E6 Detaliczna<br />Skrytka Poczt=
+owa 2108<br />90-959 =A3=F3d=BC 2<br /><a href=3D"http://www.mbank.pl">www.=
+mBank.pl</a><br />mLinia: 0 801 300 800<br />+48 (42) 6 300 800</td>
+        </tr>
+      </table>
+      <table cellpadding=3D"0" cellspacing=3D"0" width=3D"600">
+        <tr>
+          <td align=3D"right">JAN KOWALSKI<br />USER@EXAMPLE.COM</td>
+        </tr>
+      </table>
+      <br />
+      <br />
+      <table cellpadding=3D"0" cellspacing=3D"0" width=3D"600">
+        <tr valign=3D"top" height=3D"60">
+          <td>
+            <h5 align=3D"center" class=3D"znaki">2021-05-07 -=20
+		Powiadomienie e-mail
+			=09
+		</h5>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h5 align=3D"center" class=3D"znaki">Operacje</h5>
+          </td>
+        </tr>
+        <tr>
+          <td align=3D"left">
+            <table cellpadding=3D"1" cellspacing=3D"0" border=3D"1" align=
+=3D"left" bgcolor=3D"#F9F9F9" bordercolor=3D"#D6D6D6">
+              <tr class=3D"head">
+                <td>
+                  <center>
+                    <nobr>Czas operacji</nobr>
+                    <br />(GG:MM)</center>
+                </td>
+                <td>
+                  <center>Opis operacji</center>
+                </td>
+              </tr>
+              <tr>
+                <td class=3D"data" align=3D"center">
+                  <nobr>01:50</nobr>
+                </td>
+                <td class=3D"data">mBank: Przelew przych. z rach. 6110...90=
+1234 na rach. 12345678 kwota 200,00 PLN od ANNA KOWALCZYKOWA UL; SK=A3ADKA =
+CZ=A3O...; Dost. 796,03 PLN</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <p />
+      <table cellpadding=3D"0" cellspacing=3D"0" width=3D"600">
+        <tr>
+          <td align=3D"left">
+Niniejszy dokument sporz=B1dzono na podstawie art. 7 Ustawy Prawo Bankowe (=
+Dz. U. Nr 140 z 1997 roku, poz.939 z p=F3=BCniejszymi zmianami).<br />
+Nie wymaga podpisu ani stempla.<br />
+W przypadku wyst=B1pienia niezgodno=B6ci w przes=B3anym wykazie w zakresie =
+wykonywanych operacji prosimy o kontakt z mLini=B1 i podanie operatorowi nu=
+meru referencyjnego maila.<br />
+Numer referencyjny maila: L00000001.
+</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+--------------050609090100050404010709--
+
+--------------050909040207010904090704
+Content-Transfer-Encoding: base64
+Content-Type: application/pkcs7-signature; name="smime.p7s"
+Content-Disposition: attachment; filename="smime.p7s"
+
+MIIAAA==
+
+--------------050909040207010904090704--
+

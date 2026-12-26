@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L272",
+    "seen": "2025-11",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. The line breaks and the reference are from the test of nicholaslimck/actual-transaction-automation, the first source lost them.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1500.00",
+            "currency": "SGD",
+            "date": "2025-11-14T09:16:00+08:00",
+            "account": "7777",
+            "counterpartyName": "EXAMPLE PERSON",
+            "description": "FAST transfer",
+            "bankReference": "IEBGPP00000000001"
+        }
+    ]
+}

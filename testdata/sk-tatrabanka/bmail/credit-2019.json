@@ -1,0 +1,24 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-payments-module/blob/2a22d7ac313be95db44636a9f8a8cc3bf99a2fdb/docs/tatrabanka.eml",
+    "seen": "2019-12",
+    "notes": "Delivery headers are removed and the sender, which the source shows as example.com, is put back from its mail matcher. Account numbers, VS and the name are synthetic. VS has eleven digits, more than the ten a symbol can have, and is kept as printed. \"Ucet protistrany\" holds a name. The reference line ends with spaces.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "4.00",
+            "currency": "EUR",
+            "date": "2019-12-11T13:13:00+01:00",
+            "account": "SK2411000000002600000003",
+            "counterpartyAccount": "1100/000000-2611000009",
+            "counterpartyName": "Vzorova Jana, Ing.",
+            "vs": "12000000001",
+            "ss": "123",
+            "ks": "308",
+            "reference": "/VS12000000001/SS123/KS308",
+            "description": "CCINT 1100/000000-2611000009",
+            "balance": "88888.62",
+            "availableBalance": "88888.62"
+        }
+    ]
+}

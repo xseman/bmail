@@ -1,0 +1,5 @@
+Pohyb na účtě
+Datum a čas                        2026-10-20T14:23. 2026-10-20T14:23. 2026-10-20T14:23
+Částka v měně účtu                 -1.000,00 CZK
+Typ pohybu                         Platba kartou
+Disponibilní zůstatek po pohybu    +25.944,42 CZK

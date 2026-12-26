@@ -1,0 +1,21 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/karelbartunek/bank-email-aviso/blob/8e12cfc2b02612612807ac8415730934db8d7333/tests/resources/CZ/csob_html_0.txt",
+    "seen": "2024-01",
+    "notes": "The HTML of \"Moje info - Avízo\" as sent. Trap: the bank leaves the rows it does not use inside HTML comments (\"Zaslaná částka platby\", \"Kurz\", \"Konstantní symbol\", \"Specifický symbol\" with 0), so comments must go before the text is read. Accounts are synthetic, the names are placeholders of the source.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "9711.00",
+            "currency": "CZK",
+            "date": "2024-01-11",
+            "account": "1000000005/0300",
+            "counterpartyAccount": "19-2100000007/0710",
+            "counterpartyName": "Testovací plátce",
+            "vs": "12345678",
+            "message": "Testovaci zprava",
+            "description": "Příchozí úhrada",
+            "balance": "100000.00"
+        }
+    ]
+}

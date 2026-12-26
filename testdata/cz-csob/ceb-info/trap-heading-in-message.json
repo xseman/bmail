@@ -1,0 +1,23 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/sprava-dne-chyba.txt",
+    "seen": "2026",
+    "notes": "Trap: the message reads like the start of the first sentence. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "2500.00",
+            "currency": "CZK",
+            "date": "2026-10-03",
+            "account": "1000000005",
+            "counterpartyAccount": "1200000018/0300",
+            "counterpartyName": "Novák Jan",
+            "vs": "2024001",
+            "ss": "77",
+            "ks": "0308",
+            "message": "Dne 1.10.2026 byla na účtu chyba, vracím",
+            "description": "Příchozí úhrada",
+            "balance": "12345.67"
+        }
+    ]
+}

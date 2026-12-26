@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/felixelgato98/build-day-medellin/blob/c86a77f36fb033a68183f8925eaa3171d20e2393/src/features/gmail/__fixtures__/reales.ts",
+    "seen": "2026-09",
+    "notes": "Decoded body, one sentence, sender alertasynotificaciones@notificacionesbancolombia.com. Names and accounts replaced by the author, amounts kept. Here a dot separates thousands and a comma decimals. Subject: Bancolombia: Compraste COP19.917,00 en UBER*RIDES",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-19917.00",
+            "currency": "COP",
+            "date": "2026-09-17T20:43:00-05:00",
+            "card": "*1234",
+            "counterpartyName": "UBER*RIDES",
+            "description": "Compraste"
+        }
+    ]
+}

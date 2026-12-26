@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/MonetaBankEmailNoticeParserTest.php#L65-L83",
+    "seen": "2026-07",
+    "notes": "Written by the author of the test after the credit. \"Od\" would be the account of the beneficiary here, no real debit confirms it. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1250.50",
+            "currency": "CZK",
+            "date": "2026-07-15",
+            "account": "238***891",
+            "counterpartyAccount": "2100000007/0100",
+            "vs": "2607001",
+            "description": "Platba faktury VS: 2607001",
+            "availableBalance": "10000.00"
+        }
+    ]
+}

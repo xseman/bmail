@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/nicholaslimck/actual-transaction-automation/blob/3d1d3aa987549615a2c99c4506fda6da42c56cea/tests/test_dbs.py#L318",
+    "seen": "2026-09",
+    "notes": "A test of another parser, the values are replaced here again. Sender paylah.alert@dbs.com. The day has no year, so the movement has no date. The payer stands behind \"From\". The own side is a wallet with a phone number, so the movement has no account.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "0.10",
+            "currency": "SGD",
+            "counterpartyName": "TEST LTD",
+            "description": "PayLah! refund",
+            "bankReference": "260000000001MC000001"
+        }
+    ]
+}

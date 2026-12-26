@@ -1,0 +1,15 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/kevinher7/mail-bean/blob/19f36606bd55c629e366b90c479d8f729773c38c/tests/fixtures/smbc-debit-01.eml",
+    "seen": "2026-08",
+    "notes": "Whole mail, ISO-2022-JP in quoted-printable with escape sequences split by soft line breaks. The addressee is a placeholder in half-width katakana (ESC ( I), which a strict ISO-2022-JP decoder refuses. Message-ID and approval number are replaced. The mail says that it reports an authorisation, not the final charge.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-5000",
+            "currency": "JPY",
+            "date": "2026-08-14T17:01:13+09:00",
+            "counterpartyName": "SUICA GOOGLEPAY"
+        }
+    ]
+}

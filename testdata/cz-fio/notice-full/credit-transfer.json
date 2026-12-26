@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/incoming-transfer.eml",
+    "seen": "2026-11",
+    "notes": " Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "42000.00",
+            "currency": "CZK",
+            "date": "2026-11-03T10:49:00+01:00",
+            "account": "2000000018",
+            "counterpartyAccount": "2200000004/5500",
+            "counterpartyName": "vzorova firma s.r.o.",
+            "vs": "20260042",
+            "message": "VZOROVA FIRMA S R O",
+            "description": "Bezhotovostní příjem",
+            "bankReference": "10000000002",
+            "balance": "54345.67"
+        }
+    ]
+}

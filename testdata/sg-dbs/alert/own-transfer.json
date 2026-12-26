@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/aniruddha-adhikary/dbs-transaction-email-parser/blob/273a9c14a9fd3a23616e90ed2f18c60a430c88d1/tests/templates/transaction/transfer-out-bank-own-account.txt",
+    "seen": "2021",
+    "notes": "A test of another parser. Numbers and names are replaced. The day has no year, so the movement has no date. The customer has named the accounts.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1885.53",
+            "currency": "SGD",
+            "account": "0000",
+            "counterpartyAccount": "1111",
+            "counterpartyName": "Emergency Fund",
+            "description": "Funds Transfer to own account",
+            "bankReference": "20000000002"
+        }
+    ]
+}

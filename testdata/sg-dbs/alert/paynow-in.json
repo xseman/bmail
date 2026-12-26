@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/dbs/paynow-in-1.txt",
+    "seen": "2026-11",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\"; the text of its HTML body, the empty lines are fewer. Sender ibanking.alert@dbs.com. Subject: digibank Alerts - You've received a transfer",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "75.20",
+            "currency": "SGD",
+            "date": "2026-11-08T21:55:00+08:00",
+            "account": "3307",
+            "counterpartyName": "LIM MEI LING",
+            "description": "PayNow",
+            "bankReference": "1790000000000000000001C100000000000"
+        }
+    ]
+}

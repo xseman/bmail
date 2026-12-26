@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/uob-sg/paynow-out.txt",
+    "seen": "2026-08",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender contains \"unialerts\".",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-20.00",
+            "currency": "SGD",
+            "date": "2026-08-27T18:57:00+08:00",
+            "account": "0000",
+            "counterpartyName": "TEST MERCHANT SG",
+            "description": "PayNow transfer"
+        }
+    ]
+}

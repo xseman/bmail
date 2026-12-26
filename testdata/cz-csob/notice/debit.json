@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/CsobBankEmailNoticeParserTest.php#L60-L79",
+    "seen": "2026",
+    "notes": "The account of the other side has a prefix, VS has thirteen digits. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-10000.00",
+            "currency": "CZK",
+            "date": "2026-05-31",
+            "account": "1000000005/0300",
+            "counterpartyAccount": "35-2000000018/0100",
+            "vs": "0009000000001",
+            "ks": "1120",
+            "description": "Odchozí úhrada okamžitá",
+            "balance": "0.00"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/vub/platba-bez-sign.txt",
+    "seen": "2019",
+    "notes": "SIGN, ŠS and KS are missing and the last letter of \"zrealizovaný\" is lost. Accounts and VS are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "34.90",
+            "date": "2019-12-11",
+            "account": "SK6602000000001200000018",
+            "counterpartyAccount": "SK6602000000001100000002",
+            "vs": "9900000002"
+        }
+    ]
+}

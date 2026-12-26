@@ -1,0 +1,17 @@
+{
+    "evidence": "inferred",
+    "source": "https://help.comgate.eu/docs/e-mailove-notifikace-pro-obchodnika",
+    "seen": "2026",
+    "notes": "The confirmed mail with the other state that the help names: \"je označena jako Zrušeno\", for example after the payment expired.",
+    "transactions": [
+        {
+            "status": "rejected",
+            "amount": "905.00",
+            "currency": "CZK",
+            "date": "2024-01-16T23:03:24+01:00",
+            "vs": "900000001",
+            "message": "24010001",
+            "bankReference": "AB12-CD34-EF56"
+        }
+    ]
+}

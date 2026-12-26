@@ -1,0 +1,10 @@
+<html><body><div>
+    <table role="presentation"><tr><td><h1 class="h1">2026-10-04 -
+Powiadomienie <span lang="en">e-mail</span></h1></td></tr>
+    <tr><td><table border="1"><tr><th class="th">Dane banku</th><th class="th">Dane klienta</th></tr>
+      <tr><td class="td">mBank S.A.</td><td class="td">JAN KOWALSKI</td></tr></table></td></tr>
+    <tr><td><table border="1">
+      <tr><th class="th"><nobr>Czas operacji</nobr><br />(GG:MM)</th><th class="th">Opis operacji</th></tr>
+      <tr><td class="td"><nobr>12:00</nobr></td><td class="td">mBank: Odmowa autoryzacji 5575***1234: BRAK ŚRODKÓW. REVOLUT**1234* VILNIUS. Naleznosc: 1346,84 PLN. Dostepne: 98,10 PLN.</td></tr><tr><td class="td"><nobr>18:02</nobr></td><td class="td">mBank: Autoryzacja karty 5575***1234: LIDL SIERAKOWSKIEGO WARSZAWA. Kwota: 36,53 PLN. Dostepne: 61,57 PLN.</td></tr>
+    </table></td></tr></table>
+  </div></body></html>

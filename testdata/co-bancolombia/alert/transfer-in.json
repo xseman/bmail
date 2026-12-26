@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/felixelgato98/build-day-medellin/blob/c86a77f36fb033a68183f8925eaa3171d20e2393/src/features/gmail/__fixtures__/reales.ts",
+    "seen": "2026-09",
+    "notes": "Decoded body, one sentence, sender alertasynotificaciones@notificacionesbancolombia.com. Names and accounts replaced by the author, amounts kept. Here a comma separates thousands and there are no decimals: twenty thousand, not twenty. The currency is only \"$\", COP is the currency of the account. Subject: Bancolombia: Recibiste una transferencia por $20,000",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "20000.00",
+            "currency": "COP",
+            "date": "2026-09-12T13:00:00-05:00",
+            "account": "**0000",
+            "counterpartyName": "PEPITA PEREZ",
+            "description": "Recibiste una transferencia"
+        }
+    ]
+}

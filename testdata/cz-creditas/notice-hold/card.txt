@@ -1,0 +1,11 @@
+Hezký den,
+
+zůstatek na účtu 1000000005/2250 se snížil o částku 315,00 CZK (Blokace). Disponibilní zůstatek 23.06.2026 16:39 je 12 489,48 CZK.
+
+Detail platby:
+- změna na účtu: 1000000005/2250
+- datum: 23.06.2026 16:39
+- částka: 315,00 CZK
+- disponibilní zůstatek: 12 489,48 CZK
+
+Vaše Banka CREDITAS

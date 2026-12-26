@@ -1,0 +1,18 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/vichpetr/rodinne-finance/blob/1f12d7530ba887a1588698bf6bd369a9f3979a08/apps/web/test/statements/fixtures.ts#L1157-L1174",
+    "seen": "2026-11",
+    "notes": "Fixture of a parser with placeholder values, forwarded from Gmail, which adds the asterisks and joins the cells of the table; the head of the forwarded mail is removed. Pending: the bank accepted an order, nothing is booked and a second mail reports the movement. Subject: Moje info - Potvrzení přijetí platebního příkazu.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-250.00",
+            "currency": "CZK",
+            "date": "2026-11-16",
+            "account": "000000-1000000005/0300",
+            "counterpartyAccount": "000000-2200000004/0800",
+            "vs": "4321",
+            "description": "Okamžitý příkaz k úhradě"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Progressbar/transactions/blob/25c292e25c2c037ee9ae13f62148169d746e5e88/vydej.eml",
+    "seen": "2012-10",
+    "notes": "Text of a mail from 12.10.2012, forwarded by hand; subject \"Fio banka - vydaj na konte\". SS is all zeros. The Ruby parser of the source looks for \"vydej\" and never matches it. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-410.01",
+            "account": "2000000018",
+            "counterpartyAccount": "2200000004/1100",
+            "vs": "0002100001",
+            "ks": "0308",
+            "balance": "1663.36"
+        }
+    ]
+}

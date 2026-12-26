@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/dbs/paynow-out-1.txt",
+    "seen": "2026-11",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\"; the text of its HTML body, the empty lines are fewer. Sender ibanking.alert@dbs.com. The day has no year, so the movement has no date. The mail has no reference.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-42.50",
+            "currency": "SGD",
+            "account": "3307",
+            "counterpartyName": "TAN AH KOW",
+            "description": "PAYNOW"
+        }
+    ]
+}

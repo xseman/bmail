@@ -1,0 +1,48 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/karelbartunek/bank-email-aviso/blob/8e12cfc2b02612612807ac8415730934db8d7333/tests/resources/CZ/csob_multi_0.txt",
+    "seen": "2022-10",
+    "notes": "Three transactions in one mail, the last one is a debit; the balances follow each other. Values are placeholders of the author, who writes of mails with up to ten. Accounts are synthetic, the names are placeholders of the source.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1500.50",
+            "currency": "CZK",
+            "date": "2022-10-14",
+            "account": "1000000005",
+            "counterpartyAccount": "2300000001/0100",
+            "counterpartyName": "TEST CUSTOMER",
+            "vs": "987654321",
+            "message": "Gift vouchers\nExample Company s.r.o.",
+            "description": "Příchozí úhrada",
+            "balance": "9999.99"
+        },
+        {
+            "status": "booked",
+            "amount": "3170.00",
+            "currency": "CZK",
+            "date": "2022-10-14",
+            "account": "1000000005",
+            "counterpartyAccount": "2300000001/0100",
+            "counterpartyName": "TEST CUSTOMER",
+            "vs": "987654322",
+            "ks": "0308",
+            "message": "Gift vouchers\nExample Company s.r.o.",
+            "description": "Příchozí úhrada",
+            "balance": "13169.99"
+        },
+        {
+            "status": "booked",
+            "amount": "-250.00",
+            "currency": "CZK",
+            "date": "2022-10-14",
+            "account": "1000000005",
+            "counterpartyAccount": "2200000004/0800",
+            "counterpartyName": "TEST SUPPLIER",
+            "vs": "555",
+            "message": "Invoice 555",
+            "description": "Odchozí úhrada",
+            "balance": "12919.99"
+        }
+    ]
+}

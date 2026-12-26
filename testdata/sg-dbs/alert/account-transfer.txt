@@ -1,0 +1,7 @@
+Transaction Ref: FT260930MB00000001
+Your Funds Transfer to Other DBS/POSB account dated 30 Sep has been completed.
+Date & Time: 30 Sep10:21(SGT)
+Amount: SGD 500.00
+From: DBS eMulti-Currency Autosave Account A/C ending 3333
+To: Test Person (A/C ending 4444)
+If unauthorised, please call DBS hotline.

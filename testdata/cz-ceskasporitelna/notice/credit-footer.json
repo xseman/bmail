@@ -1,0 +1,20 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/hearthlog/hearthlog-module-finance/blob/6da3b49bfe99a38c584a71c0d7f4ae197f538122/src/finance/bank-parsers/csas.ts",
+    "seen": "2026-11",
+    "notes": "Rebuilt from the parser: \"právě dorazila\", \"Název protistrany\", and the footer \"Jsme tu pro Vás\", which is no part of the message above it.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "100.00",
+            "currency": "CZK",
+            "date": "2026-11-22T08:05:00+01:00",
+            "account": "1000000005/0800",
+            "counterpartyAccount": "2100000007/2010",
+            "counterpartyName": "Novák Jan",
+            "vs": "20260003",
+            "message": "Příspěvek",
+            "availableBalance": "3849.50"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/felixelgato98/build-day-medellin/blob/c86a77f36fb033a68183f8925eaa3171d20e2393/src/features/gmail/__fixtures__/reales.ts",
+    "seen": "2026-09",
+    "notes": "Decoded body, one sentence, sender alertasynotificaciones@notificacionesbancolombia.com. Names and accounts replaced by the author, amounts kept. Here a comma separates thousands and a dot decimals; the year has two digits. The currency is only \"$\", COP is the currency of the account. Subject: Bancolombia: Transferiste $5,600.00",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-5600.00",
+            "currency": "COP",
+            "date": "2026-09-15T16:38:00-05:00",
+            "account": "*0000",
+            "counterpartyAccount": "*1111111111",
+            "description": "Transferiste"
+        }
+    ]
+}

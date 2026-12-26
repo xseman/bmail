@@ -1,0 +1,17 @@
+{
+    "evidence": "published",
+    "source": "https://help.comgate.eu/docs/en/notifications-for-merchants",
+    "seen": "2024",
+    "notes": "Pending: the gateway holds the money and pays it out later in one bulk transfer. The page shows a rendered plain-text part; the three MIME headers are added so that the file can be read. Shop, ids and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "905.00",
+            "currency": "CZK",
+            "date": "2024-01-16T23:03:24+01:00",
+            "vs": "900000001",
+            "message": "24010001",
+            "bankReference": "AB12-CD34-EF56"
+        }
+    ]
+}

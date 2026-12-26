@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/karelbartunek/bank-email-aviso/blob/8e12cfc2b02612612807ac8415730934db8d7333/tests/resources/CZ/csob_2.txt",
+    "seen": "2023-01",
+    "notes": "The monthly fee. No account of the other side, \"Název protistrany\" is the name of the fee, and the message on two lines has amounts of its own. Accounts are synthetic, the names are placeholders of the source.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-85.00",
+            "currency": "CZK",
+            "date": "2023-01-28",
+            "account": "1000000005",
+            "counterpartyName": "Service Fees",
+            "ks": "0898",
+            "message": "Za vedení účtu a výpisu: 80,00\nZa transakce: 5,00",
+            "description": "Za vedení účtu, výpisy a transakce",
+            "balance": "9999.99"
+        }
+    ]
+}

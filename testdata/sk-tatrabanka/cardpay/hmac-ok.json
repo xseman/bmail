@@ -1,0 +1,16 @@
+{
+    "evidence": "published",
+    "source": "https://web.archive.org/web/20240629092135/https://www.tatrabanka.sk/cardpay/CardPay_technicka_prirucka_HMAC.pdf",
+    "seen": "2024",
+    "notes": "CardPay manual 4.0, chapter 4.3.2. Pending: the bank authorised a card payment, settlement comes later. TIMESTAMP is UTC. The PDF wraps the string over several lines, the manual says that the parameters are separated by a space. The printed HMAC does not match the example key of the manual.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "100.00",
+            "currency": "EUR",
+            "date": "2014-09-16T15:25:29+02:00",
+            "vs": "123456",
+            "bankReference": "65487"
+        }
+    ]
+}

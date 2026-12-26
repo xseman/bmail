@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L409",
+    "seen": "2026-05",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. Sender notifications@ocbc.com, subject: OCBC Alert Withdrawal Made",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-16000.00",
+            "currency": "SGD",
+            "date": "2026-05-12T20:30:00+08:00",
+            "account": "123456",
+            "description": "withdrawn"
+        }
+    ]
+}

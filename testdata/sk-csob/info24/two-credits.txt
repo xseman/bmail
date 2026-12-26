@@ -1,0 +1,7 @@
+dňa 6.9.2019 bola na účte SK29 7500 0000 0030 0000 0004 zaúčtovaná suma SEPA platobného príkazu:
+suma: +100,00 EUR
+
+dňa invalid text that does not match pattern
+
+dňa 7.9.2019 bola na účte SK43 7500 0000 0040 0000 0009 zaúčtovaná suma SEPA platobného príkazu:
+suma: +200,00 EUR

@@ -1,0 +1,58 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Hadatko/ha-banking/blob/b623d3d0302e1218f1668833368d6f9642e40e97/test/test_mbank.py",
+    "seen": "2026-11",
+    "notes": "A failed standing order, a transfer in, an instant payment out, a card payment and an instant payment out. The failed order is rejected; the bank tries it again for three days. The rows are from real summaries, the author of the test built the frame after the real mail; there it is also signed (smime.p7s), which is left out. The rows are written without diacritics, only names keep them. The day comes from the heading and the time from the row. Accounts and names are synthetic.",
+    "transactions": [
+        {
+            "status": "rejected",
+            "amount": "-6829.00",
+            "currency": "CZK",
+            "date": "2026-11-13T02:33:00+01:00",
+            "counterpartyName": "NAJEMNE 1000 -AVAL",
+            "description": "Trvaly prikaz /inkaso"
+        },
+        {
+            "status": "booked",
+            "amount": "51980.00",
+            "currency": "CZK",
+            "date": "2026-11-13T12:53:00+01:00",
+            "account": "10000005",
+            "counterpartyAccount": "...11111/0100",
+            "message": "Vzor Jan...",
+            "description": "Prichozi platba",
+            "availableBalance": "57655.39"
+        },
+        {
+            "status": "booked",
+            "amount": "-5500.00",
+            "currency": "CZK",
+            "date": "2026-11-13T14:36:00+01:00",
+            "account": "10000005",
+            "counterpartyAccount": "...22222/0300",
+            "counterpartyName": "ERA - HYPO",
+            "description": "Odch. okamzita platba",
+            "availableBalance": "52155.39"
+        },
+        {
+            "status": "booked",
+            "amount": "-550.00",
+            "currency": "CZK",
+            "date": "2026-11-13T14:36:00+01:00",
+            "account": "10000005",
+            "message": "MSPOŘENÍ",
+            "availableBalance": "51605.39"
+        },
+        {
+            "status": "booked",
+            "amount": "-1255.80",
+            "currency": "CZK",
+            "date": "2026-11-13T16:36:00+01:00",
+            "account": "10000005",
+            "counterpartyAccount": "...33333/0600",
+            "counterpartyName": "JANA VZOROVÁ",
+            "description": "Odch. okamzita platba",
+            "availableBalance": "34349.59"
+        }
+    ]
+}

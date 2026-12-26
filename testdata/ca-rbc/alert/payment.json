@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/xhos/nagomi-email-parser/blob/c131f0c7a0f1ce26e9ff8b19ef8d4f607aca0bde/internal/email/rbc/testdata/payment-made.decoded.eml",
+    "seen": "2025-09",
+    "notes": "Decoded body without the tags. The author replaced the sender and every link with example.com. The mail prints \"$\", CAD is the currency of the account. Money for the card itself. Subject: Payment Made",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "415.54",
+            "currency": "CAD",
+            "date": "2025-09-12",
+            "card": "************1001",
+            "description": "payment"
+        }
+    ]
+}

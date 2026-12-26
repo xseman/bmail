@@ -1,0 +1,19 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/mediahost/mt/blob/0df2712c53eda6afb507e655fd2330caaea4bec6/app/extensions/PaymentNotification/testMails/vub.txt",
+    "seen": "2015-01",
+    "notes": "The notice about a movement in the body of the mail, not the encrypted ePlatby attachment. The amount has no sign, \"kreditná transakcia\" gives the direction. Empty symbols keep their label. \"Popis\" is the name of the payer here, but the label does not say so, so it is the message. \"Použiteľný zostatok\" is higher than \"Vlastné prostriedky\" by the overdraft and is availableBalance; own funds are not the booked balance and are left out. Delivery headers are removed. Accounts, VS and the name are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "281.00",
+            "currency": "EUR",
+            "date": "2015-01-21T18:21:17+01:00",
+            "account": "SK1902000000001300000007",
+            "counterpartyAccount": "SK4702000000001400000004",
+            "vs": "19001",
+            "message": "Jana Vzorova",
+            "availableBalance": "48244.36"
+        }
+    ]
+}

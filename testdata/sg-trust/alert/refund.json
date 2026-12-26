@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/refund.txt",
+    "seen": "2025-09",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. The mail does not say that the refund is booked.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "22.33",
+            "currency": "SGD",
+            "date": "2025-09-06T20:32:00+08:00",
+            "counterpartyName": "TEST MERCHANT SG",
+            "description": "refunded"
+        }
+    ]
+}

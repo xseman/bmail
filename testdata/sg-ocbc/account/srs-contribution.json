@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L417",
+    "seen": "2026-05",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. The source has lost the line breaks, here they stand before each label as in the other notices of the bank. Money for the retirement account of the same customer. The day stands before the month, as in the test of the source. Sender notifications@ocbc.com, subject: OCBC Alert: Your request to make an SRS contribution is successful",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-15300.00",
+            "currency": "SGD",
+            "date": "2026-05-12",
+            "account": "XXXXXXXX3456",
+            "counterpartyAccount": "XXXXXXXX0000",
+            "description": "contribution",
+            "bankReference": "0000"
+        }
+    ]
+}

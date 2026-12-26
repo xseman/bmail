@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/vincent-tg/payment-tracker/blob/328292651050ccc2027ce3b68c682b63819fe4e1/emails/real_email_2.eml",
+    "seen": "2026-03",
+    "notes": "Whole mail without the headers of the forwarding mailboxes; holder, card, address and Message-ID are replaced and the HTML part is encoded again. The time stands before the date.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-58000",
+            "currency": "VND",
+            "date": "2026-03-03T08:51:00+07:00",
+            "card": "5268***1234",
+            "counterpartyName": "7ELEVEN_1062",
+            "description": "Thanh toán dịch vụ - hàng hóa"
+        }
+    ]
+}

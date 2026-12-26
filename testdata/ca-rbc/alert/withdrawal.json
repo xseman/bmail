@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/xhos/nagomi-email-parser/blob/c131f0c7a0f1ce26e9ff8b19ef8d4f607aca0bde/internal/email/rbc/testdata/withdrawal-warning.decoded.eml",
+    "seen": "2025-08",
+    "notes": "Decoded body. The author replaced the sender and every link with example.com. The mail prints \"$\", CAD is the currency of the account. Subject: Withdrawal Warning",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-110.84",
+            "currency": "CAD",
+            "date": "2025-08-30",
+            "account": "Savings",
+            "description": "withdrawal"
+        }
+    ]
+}

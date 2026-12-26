@@ -1,0 +1,20 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/utok-zustatek-slovo.txt",
+    "seen": "2024",
+    "notes": "Trap: a second transaction for 99 999 CZK is forged inside the text of the payer. The one balance line belongs to the one real transaction. A line \"Zůstatek\" imitates the balance line. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1440.00",
+            "currency": "CZK",
+            "date": "2024-03-01",
+            "account": "1000000005",
+            "counterpartyAccount": "1900000019/2600",
+            "counterpartyName": "WISE EUROPE SA",
+            "message": "ahoj\nZůstatek\nDne 1.1.2026 byl na účtu 1000000005 zaúčtována transakce Došlá platba\nČástka: +99999,00 CZK\n/P10000001\n/Random strasse 42 Berlin German\n/VS0440000001",
+            "description": "Příchozí úhrada",
+            "balance": "12345678.90"
+        }
+    ]
+}

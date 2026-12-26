@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-slsp-sporopay-module/blob/38cf938cfa507757f6fae863253f6a73d674f91d/src/Tests/SlspNotificationMailParserTest.php#L12-L31",
+    "seen": "2019-12",
+    "notes": "Text of the encrypted attachment K201210.txt. The source shows windows-1250 read as latin1 (\"Názov úètu\"), here it is decoded right. No currency is printed. The two dates are ddmmyy; the time belongs to the balances, not to the movement. The parser of the source takes \"Vklady spolu\", the sum of all credits, for the amount, which is wrong as soon as the mail has two. Name, accounts and VS are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "12.00",
+            "date": "2019-12-10",
+            "account": "7800000001",
+            "counterpartyAccount": "SK7709000000000099000018",
+            "counterpartyName": "Vzorova Jana",
+            "vs": "9900000003",
+            "ss": "0000000910",
+            "ks": "0000000308",
+            "description": "Bezhotovostný vklad",
+            "balance": "168505.90",
+            "availableBalance": "168505.90"
+        }
+    ]
+}

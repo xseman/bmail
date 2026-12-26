@@ -1,0 +1,7 @@
+Dátum: 1.1.2020
+Z účtu: SK6602000000001100000002
+Na účet: SK6602000000001200000018
+poznamka Suma: 999,00
+Suma: 1,00
+VS: 10
+Stav: zrealizovaný

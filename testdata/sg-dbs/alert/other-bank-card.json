@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/nicholaslimck/actual-transaction-automation/blob/3d1d3aa987549615a2c99c4506fda6da42c56cea/tests/test_dbs.py#L105",
+    "seen": "2026-06",
+    "notes": "A test of another parser, the values are replaced here again. Sender ibanking.alert@dbs.com. The day has no year, so the movement has no date.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-100.00",
+            "currency": "SGD",
+            "account": "0000",
+            "counterpartyName": "Other bank's card ending 1234",
+            "description": "payment for your other bank's credit card",
+            "bankReference": "10000000000000000001"
+        }
+    ]
+}

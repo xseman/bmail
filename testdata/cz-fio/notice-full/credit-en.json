@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/FioBankEmailNoticeParserTest.php#L228-L243",
+    "seen": "2026-10",
+    "notes": "English mail. The date is month/day/year, the currency stands before the amount, thousands have a comma. A user posted the text with masked values (myinvoice issue 291), the author of the test filled them in. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1.00",
+            "currency": "CZK",
+            "date": "2026-10-25T10:37:00+01:00",
+            "account": "2000000018",
+            "counterpartyAccount": "2100000007/2010",
+            "counterpartyName": "Novák, Jan",
+            "vs": "123456",
+            "message": "Faktura 123456",
+            "description": "Credit transfers within the bank",
+            "bankReference": "10000000006",
+            "balance": "1234.75"
+        }
+    ]
+}

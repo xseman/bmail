@@ -1,0 +1,23 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/karelbartunek/bank-email-aviso/blob/8e12cfc2b02612612807ac8415730934db8d7333/tests/resources/CZ/csob_html_1.txt",
+    "seen": "2024-01",
+    "notes": "As credit-html, with the rows of KS and SS outside the comments. The name is cut by the bank. Accounts are synthetic, the names are placeholders of the source.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1771.20",
+            "currency": "CZK",
+            "date": "2024-01-10",
+            "account": "1000000005/0300",
+            "counterpartyAccount": "2200000004/0800",
+            "counterpartyName": "Testovací firma s.r.",
+            "vs": "0020240101",
+            "ss": "0020240102",
+            "ks": "1178",
+            "message": "Testovaci zprava",
+            "description": "Příchozí úhrada",
+            "balance": "100000.00"
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+Dobrý den, zůstatek účtu 2800000008 se 1.1.2025 v 14:20 zvýšil o 10 000 CZK. Další parametry Typ pohybu: příchozí Protistrana: 1000000005/2010 ID pokynu: 25000000001 Variabilní symbol: 2002 Specifický symbol: 0308 Konstantní symbol: 101113 Uživatelský symbol: Záloha Chorvatsko Zpráva pro příjemce: Záloha Chorvatsko Aktuální zůstatek: 1 000 000 CZK

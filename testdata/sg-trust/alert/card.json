@@ -1,0 +1,15 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/card.txt",
+    "seen": "2025-08",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. A card payment, a later mail may cancel or refund it.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-12.34",
+            "currency": "SGD",
+            "date": "2025-08-02T03:09:00+08:00",
+            "counterpartyName": "TEST MERCHANT SG"
+        }
+    ]
+}

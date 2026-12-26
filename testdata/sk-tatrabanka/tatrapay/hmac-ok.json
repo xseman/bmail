@@ -1,0 +1,17 @@
+{
+    "evidence": "published",
+    "source": "https://web.archive.org/web/20170626091541/http://www.tatrabanka.sk/tatrapay/TatraPay_technicka_prirucka_HMAC.pdf",
+    "seen": "2017",
+    "notes": "TatraPay manual 4.0. Booked: the manual says for OK \"bola pripísaná na účet obchodníka\". Without TXN and AC the text cannot be told from CardPay by its fields alone. TIMESTAMP is UTC. The PDF wraps the string over several lines, the manual says that the parameters are separated by a space. The printed HMAC does not match the example key of the manual.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "100.00",
+            "currency": "EUR",
+            "date": "2014-09-16T15:25:29+02:00",
+            "vs": "123456",
+            "ss": "2205",
+            "bankReference": "1971"
+        }
+    ]
+}

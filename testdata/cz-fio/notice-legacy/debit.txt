@@ -1,0 +1,8 @@
+Výdaj na kontě: 2000000018
+Částka: 5 000,00
+VS: 08100001
+US: Najem skladovych prostor
+Aktuální zůstatek: 17 449,23
+Protiúčet: 2100000007/3030
+SS:
+KS: 0

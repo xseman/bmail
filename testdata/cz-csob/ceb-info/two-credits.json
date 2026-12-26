@@ -1,0 +1,34 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/viac-transakcii.txt",
+    "seen": "2018",
+    "notes": "Two transactions in one mail, the second balance is the first one plus the second amount. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1234.56",
+            "currency": "CZK",
+            "date": "2018-09-25",
+            "account": "1000000005",
+            "counterpartyAccount": "2000000018/0800",
+            "counterpartyName": "Vzorová Firma a.s.",
+            "vs": "23456789",
+            "ks": "3456",
+            "description": "Došlá platba",
+            "balance": "1234567.89"
+        },
+        {
+            "status": "booked",
+            "amount": "987.65",
+            "currency": "CZK",
+            "date": "2018-09-25",
+            "account": "1000000005",
+            "counterpartyAccount": "1900000019/2600",
+            "counterpartyName": "Druhá Firma a.s.",
+            "vs": "78787878",
+            "ks": "6789",
+            "description": "Došlá platba",
+            "balance": "1235555.54"
+        }
+    ]
+}

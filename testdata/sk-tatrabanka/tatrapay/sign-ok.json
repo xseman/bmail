@@ -1,0 +1,12 @@
+{
+    "evidence": "published",
+    "source": "https://web.archive.org/web/20090824050200/http://www.tatrabanka.sk:80/tatrapay/TatraPay_technicka_prirucka.pdf",
+    "seen": "2009",
+    "notes": "TatraPay manual 3.2, chapter 5.2, the form before HMAC. SIGN is a placeholder of the manual. The mail has no amount. Pending: this version says only that the transaction was processed correctly, not that it was credited.",
+    "transactions": [
+        {
+            "status": "pending",
+            "vs": "4325"
+        }
+    ]
+}

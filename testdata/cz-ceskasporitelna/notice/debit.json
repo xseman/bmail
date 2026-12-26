@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/issues/158",
+    "seen": "2026-06",
+    "notes": "Posted by a user with accounts and the balance masked. The accounts are filled with synthetic values, the masked balance is left as XXXX and so has no field. Newer labels \"Z účtu\" and \"Na účet\"; which one is the own account follows from the direction. KS and SS are all zeros. No date in the text.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-11490.00",
+            "currency": "CZK",
+            "account": "1000000005/0800",
+            "counterpartyAccount": "2100000007/0800",
+            "vs": "20260001",
+            "message": "AV:2600001"
+        }
+    ]
+}

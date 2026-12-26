@@ -1,0 +1,17 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/identifikacia.txt",
+    "seen": "2018",
+    "notes": "Shortened by the author of the test. tomaj returns the number behind \"Identifikace\" as the variable symbol although the line \"Variabilní symbol\" has another one; the bank's own label wins here. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1234.56",
+            "currency": "CZK",
+            "date": "2018-09-25",
+            "account": "1000000005",
+            "vs": "23456789",
+            "description": "Došlá platba"
+        }
+    ]
+}

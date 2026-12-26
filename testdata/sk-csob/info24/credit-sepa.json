@@ -1,0 +1,24 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-payments-module/blob/2a22d7ac313be95db44636a9f8a8cc3bf99a2fdb/docs/sk_csob.eml",
+    "seen": "2019-09",
+    "notes": "A whole mail: windows-1250 text in base64 inside multipart/mixed. Delivery headers are removed. The account is printed in groups of four with the name of its owner after it. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1150.00",
+            "currency": "EUR",
+            "date": "2019-09-06",
+            "account": "SK4375000000004000000009",
+            "counterpartyAccount": "SK2975000000003000000004",
+            "counterpartyName": "VZOROVY JAN",
+            "counterpartyBank": "CEKOSKBX",
+            "vs": "200000001",
+            "ss": "101",
+            "ks": "0308",
+            "reference": "/VS200000001/SS101/KS0308",
+            "message": "Kurz 2019",
+            "balance": "14050.70"
+        }
+    ]
+}

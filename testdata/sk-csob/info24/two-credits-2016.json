@@ -1,0 +1,38 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/mediahost/mt/blob/0df2712c53eda6afb507e655fd2330caaea4bec6/app/extensions/PaymentNotification/testMails/csob.txt",
+    "seen": "2016-05",
+    "notes": "Two transactions in one real mail. Each has its own balance, and the balance is the amount of the transaction itself: 156,40 and 209,50, not a running sum. The source does not say why (a sweep to another account would do it); a parser that demands that balances follow each other refuses this mail. Delivery headers are removed. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "156.40",
+            "currency": "EUR",
+            "date": "2016-05-30",
+            "account": "SK4375000000004000000009",
+            "counterpartyAccount": "SK5775000000003100000001",
+            "counterpartyName": "VZOROVA JANA",
+            "counterpartyBank": "CEKOSKBX",
+            "vs": "30001",
+            "reference": "/VS30001/SS/KS",
+            "message": "telefon",
+            "balance": "156.40"
+        },
+        {
+            "status": "booked",
+            "amount": "209.50",
+            "currency": "EUR",
+            "date": "2016-05-30",
+            "account": "SK4375000000004000000009",
+            "counterpartyAccount": "SK7975000000003200000009",
+            "counterpartyName": "DRUHA FIRMA, S.R.O.",
+            "counterpartyBank": "CEKOSKBX",
+            "vs": "30002",
+            "ss": "36000001",
+            "ks": "0308",
+            "reference": "/VS30002/SS36000001/KS0308",
+            "message": "Zalohova platba example.com",
+            "balance": "209.50"
+        }
+    ]
+}

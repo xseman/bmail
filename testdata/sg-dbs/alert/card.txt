@@ -1,0 +1,23 @@
+Card Transaction Alert
+
+Card Transaction Alert
+
+Transaction Ref: SP0000000000000000003333
+
+Dear Sir / Madam,
+
+We refer to your card transaction request dated 27/11/26. We are pleased to confirm that the transaction was completed.
+
+Date & Time: 27 Nov 23:54 (SGT)
+Amount: SGD18.90
+From: DBS/POSB card ending 6640
+To: SAMPLE RAMEN-TAMPINES
+
+If unauthorized, please call our DBS hotline. To review transaction details please login to digibank mobile.
+
+Thank you for banking with us.
+
+Yours faithfully,
+DBS Bank Ltd
+
+Please do not reply to this email as it is auto generated

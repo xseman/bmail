@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/FioBankEmailNoticeParserTest.php#L271-L278",
+    "seen": "2026",
+    "notes": "The English debit, written by the author of the test. 9/1/2026 is the first of September. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-5000.00",
+            "currency": "EUR",
+            "date": "2026-09-01T08:05:00+02:00",
+            "account": "2000000018",
+            "counterpartyAccount": "2100000007/3030",
+            "vs": "08100001",
+            "ks": "0308",
+            "balance": "17449.23"
+        }
+    ]
+}

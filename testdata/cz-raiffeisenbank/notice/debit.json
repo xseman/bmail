@@ -1,0 +1,22 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/RaiffeisenbankEmailNoticeParserTest.php#L70-L89",
+    "seen": "2026-08",
+    "notes": "A label and its value are on separate lines, the name is glued to the account. \"Z účtu\" is now the own account. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1234.56",
+            "currency": "CZK",
+            "date": "2026-08-02T16:07:00+02:00",
+            "account": "1000000005/5500",
+            "counterpartyAccount": "2100000007/0800",
+            "counterpartyName": "Příjemce Demo s.r.o.",
+            "vs": "2608001",
+            "ks": "308",
+            "message": "Faktura 2608001",
+            "description": "Odchozí úhrada",
+            "availableBalance": "98765.43"
+        }
+    ]
+}

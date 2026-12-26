@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/pot-transfer.txt",
+    "seen": "2025-07",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg. A transfer to a savings pot of the same customer. S$ is SGD.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-89.01",
+            "currency": "SGD",
+            "date": "2025-07-13T17:50:00+08:00",
+            "account": "0000",
+            "counterpartyName": "TEST POT",
+            "description": "Own Account Transfer"
+        }
+    ]
+}

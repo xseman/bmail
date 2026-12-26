@@ -1,0 +1,5 @@
+bin/
+coverage.out
+# Downloaded bank documents and tool output. Third-party
+# material stays out of git, docs/ links to it instead.
+.reference/

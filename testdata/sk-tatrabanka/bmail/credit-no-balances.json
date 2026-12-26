@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka/notifikacia-kratka.txt",
+    "seen": "2015",
+    "notes": "Accounts and symbols are synthetic, the test already had made-up values. The balance lines are missing.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "12.31",
+            "currency": "EUR",
+            "date": "2015-01-16T12:51:00+01:00",
+            "account": "SK2411000000002600000003",
+            "counterpartyAccount": "1100/000000-2600000118",
+            "vs": "2015000001",
+            "reference": "/VS2015000001/SS/KS",
+            "message": "test-sprava",
+            "description": "CCINT 1100/000000-2600000118"
+        }
+    ]
+}

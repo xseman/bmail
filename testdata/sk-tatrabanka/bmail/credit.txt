@@ -1,0 +1,20 @@
+Vazeny klient,
+
+16.1.2015 12:51 bol zostatok Vasho uctu SK2411000000002600000003 zvyseny o 12,31 EUR.
+uctovny zostatok:                            142,11 EUR
+aktualny zostatok:                           142,11 EUR
+disponibilny zostatok:                       142,11 EUR
+
+Popis transakcie: CCINT 1100/000000-2600000118
+Referencia platitela: /VS2015000001/SS/KS
+Informacia pre prijemcu: test-sprava
+
+S pozdravom
+
+TATRA BANKA, a.s.
+
+http://www.tatrabanka.sk
+
+Poznamka: Vase pripomienky alebo otazky tykajuce sa tejto spravy alebo inej nasej sluzby nam poslite, prosim, pouzitim kontaktneho formulara na nasej Web stranke.
+
+Odporucame Vam mazat si po precitani prichadzajuce bmail notifikacie. Historiu uctu najdete v ucelenom tvare v pohyboch cez internet banking a nemusite ju pracne skladat zo starych bmailov.

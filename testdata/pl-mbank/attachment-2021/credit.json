@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/hakierspejs/ksiemgowy/blob/c35f7f0af8f4cd626a255152fc8c0cd8ca47ef2c/docs/przykladowy_zalacznik_mbanku.eml",
+    "seen": "2021-05",
+    "notes": "Whole mail. The body says nothing, the movements are in the HTML attachment; its charset (iso-8859-2) is only in the HTML meta tag. The day is in the heading, the time in the row. Transport headers of the forwarding mailboxes are left out, names, accounts, address and mail reference are replaced, the payload of smime.p7s is cut to a stub, so the signature does not verify.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "200.00",
+            "currency": "PLN",
+            "date": "2021-05-07T01:50:00+02:00",
+            "account": "12345678",
+            "counterpartyAccount": "6110...901234",
+            "counterpartyName": "ANNA KOWALCZYKOWA UL",
+            "message": "SKŁADKA CZŁO...",
+            "description": "Przelew przych.",
+            "availableBalance": "796.03"
+        }
+    ]
+}

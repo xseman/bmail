@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/documentation-notice.eml",
+    "seen": "2026-11",
+    "notes": "News about contract documents from noreply@fio.cz. Names and accounts are synthetic.",
+    "error": "unknown format"
+}

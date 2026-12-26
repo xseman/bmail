@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-payments-module/blob/2a22d7ac313be95db44636a9f8a8cc3bf99a2fdb/docs/csob.eml",
+    "seen": "2020-02",
+    "notes": "A whole mail. Delivery headers are removed; the source shows the sender as example.cz, the address is from its mail matcher. The first sentence starts with a small letter, VS ends with spaces and the balance has no-break spaces. Names, accounts and VS are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "395.00",
+            "currency": "CZK",
+            "date": "2020-02-13",
+            "account": "1000000005",
+            "counterpartyAccount": "2300000001/2010",
+            "counterpartyName": "Vzorová, Jana",
+            "vs": "5010000001",
+            "description": "Příchozí úhrada okamžitá",
+            "balance": "13124149.39"
+        }
+    ]
+}

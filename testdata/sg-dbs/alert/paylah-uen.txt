@@ -1,0 +1,36 @@
+Transaction Alerts
+Problems viewing this email? Select "always display images".
+www.dbs.com.sg/personal
+
+Transaction Ref: IPS00000000000000001
+
+Dear Sir / Madam,
+
+We refer to your PayLah! Google Pay UEN transaction dated 09 Sep. We are pleased to confirm that the transaction was completed.
+
+Date & Time:
+
+09 Sep 19:27 (SGT)
+
+Amount:
+
+SGD88.00
+
+From:
+
+PayLah! Wallet (Mobile ending 0000)
+
+To:
+
+TEST PTE. LTD.
+
+To view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.
+
+Please call DBS hotline immediately if this was an unauthorised transaction.
+
+Thank you for banking with us.
+
+Yours faithfully
+DBS Bank Ltd
+
+This is an auto-generated message. Please do not reply to this email.

@@ -1,0 +1,28 @@
+Vážený kliente,
+
+toto je automaticky generovaný e-mail ze služby ČSOB CEB, neodpovídejte na něj.
+
+Dne 1.3.2024 byla na účtu 1000000005 zaúčtována transakce typu: Příchozí úhrada.
+
+Název smlouvy: Vzor International a.s.
+Číslo smlouvy: 40000001
+Majitel smlouvy: Vzor a.s.
+Účet: 1000000005, CZK, VZOR INTERNATION
+Částka: +1 440,00 CZK
+Účet protistrany: 1900000019/2600
+Název protistrany: WISE EUROPE SA
+Variabilní symbol: 0000000000
+Konstantní symbol: 0000
+Specifický symbol: 0000000000
+Zpráva příjemci: ahoj
+Zůstatek
+Dne 1.1.2026 byl na účtu 1000000005 zaúčtována transakce Došlá platba
+Částka: +99999,00 CZK
+/P10000001
+/Random strasse 42 Berlin German
+/VS0440000001
+
+Zůstatek na účtu po zaúčtování transakce: +12 345 678,90 CZK.
+
+S přáním krásného dne
+Vaše ČSOB

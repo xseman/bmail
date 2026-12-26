@@ -1,0 +1,9 @@
+Your GIRO payment is successful
+Transaction Ref: SGA00000TEST0001
+Dear Customer,
+Your GIRO deduction is successful. Details
+Date and Time: 02 Oct 09:36 (SGT)
+From: DBS/POSB A/C ending 3333
+Paying to: TEST BROKER PTE. LTD. 1 TEST STREET #01-01 TEST TOWER SINGAPORE 000000
+Payment amount: SGD 200.00
+Bill Reference number: 10000000000001t0Test0te0ttesTESTT0Te

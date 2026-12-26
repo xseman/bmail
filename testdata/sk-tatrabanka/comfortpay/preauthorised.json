@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka-cardpay/hmac-comfortpay-txn.txt",
+    "seen": "2016",
+    "notes": "TXN=PA: only a pre-authorisation, no money moves until the merchant completes it. CC is missing. TIMESTAMP is UTC. HMAC and ECDSA are made up by the author of the test and do not verify.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "44.88",
+            "currency": "EUR",
+            "date": "2016-11-26T13:16:31+01:00",
+            "vs": "4444255333",
+            "bankReference": "11224444"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/CreditasBankEmailNoticeParserTest.php#L17-L27",
+    "seen": "2026-06",
+    "notes": "\"Blokace\" is a hold, not a booking. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-315.00",
+            "currency": "CZK",
+            "date": "2026-06-23T16:39:00+02:00",
+            "account": "1000000005/2250",
+            "description": "Blokace",
+            "availableBalance": "12489.48"
+        }
+    ]
+}

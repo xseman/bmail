@@ -1,0 +1,20 @@
+Transaction Ref: 200000000002222
+
+Dear Customer,
+
+Your NETS Scan & Pay transaction on 24 Nov 11:45 SGT was successful.
+
+Date & Time: 24 Nov 11:45 SGT
+
+Amount: S$5.35
+
+From: DBS/POSB Account ending 3307
+
+To: HAPPY NOODLE STALL
+
+If unauthorised, call DBS hotline. To view transaction, please login to Digibank.
+
+Thank you for banking with us.
+
+Yours faithfully
+DBS Bank Ltd

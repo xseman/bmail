@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/xhos/nagomi-email-parser/blob/c131f0c7a0f1ce26e9ff8b19ef8d4f607aca0bde/internal/email/rbc/testdata/deposit-notice.decoded.eml",
+    "seen": "2025-09",
+    "notes": "Decoded body. The author replaced the sender and every link with example.com. The mail prints \"$\", CAD is the currency of the account. Subject: Deposit Notice",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "2.65",
+            "currency": "CAD",
+            "date": "2025-09-04",
+            "account": "Savings",
+            "description": "deposit"
+        }
+    ]
+}

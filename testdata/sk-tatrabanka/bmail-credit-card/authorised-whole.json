@@ -1,0 +1,17 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/JohnMarkinson33/johnmarkinson33.github.io/blob/35379e667e5b6f4ada2a8d9af6bc83ed975431b1/tests/fixtures/bmail/card-debet.eml",
+    "seen": "2026-12",
+    "notes": "The author says that the text of the bank is from a real mail and every value is invented; values here are replaced again. The whole mail of the format known from four lines. \"Disponibilny zostatok\" is what is left of the credit limit.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-12.40",
+            "currency": "EUR",
+            "date": "2026-02-17T18:21:00+01:00",
+            "card": "4330**1234",
+            "description": "VZOR 1234, Bratislava SK, dom nakup - autorizovana",
+            "availableBalance": "1487.60"
+        }
+    ]
+}

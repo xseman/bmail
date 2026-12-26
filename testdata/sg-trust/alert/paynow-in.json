@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/trust-sg/paynow-in.txt",
+    "seen": "2025-07",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. Sender domain trustbank.sg.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "56.78",
+            "currency": "SGD",
+            "date": "2025-07-09T14:46:00+08:00",
+            "counterpartyName": "TEST COUNTERPARTY",
+            "description": "PayNow transfer"
+        }
+    ]
+}

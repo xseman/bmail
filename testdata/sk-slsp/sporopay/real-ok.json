@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-slsp-sporopay-module/blob/38cf938cfa507757f6fae863253f6a73d674f91d/docs/slsp.eml",
+    "seen": "2019",
+    "notes": "Fields by position: prefix, number, bank code, amount, currency, vs, ss, result, real, signature. No manual was found, the names come from the return URL of the service (docs/research/merchant-notices.md). The account is taken for the merchant's own, as the signed request puts it there, and joined from three fields. Booked: real=OK reports an executed payment. The body has no date, the caller has the Date header. The source shows the sender as example.com, the address is from SlspMailConfirmationCommand.php. Account, symbols and signature are synthetic, the signature does not verify.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "12.00",
+            "currency": "EUR",
+            "account": "000000-0178451204/0900",
+            "vs": "9900120417",
+            "ss": "0000000123"
+        }
+    ]
+}

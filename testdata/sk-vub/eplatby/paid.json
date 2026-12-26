@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/vub/priklad-platby.txt",
+    "seen": "2019",
+    "notes": "Text of the attachment PPaymentTransfer1.txt, see paid-zip.eml. No currency is printed. Booked: \"zrealizovaný\", and the contract calls it a payment to the merchant's account. Accounts, VS and SIGN are synthetic, SIGN does not verify.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "13.37",
+            "date": "2019-12-11",
+            "account": "SK0602000000003142860173",
+            "counterpartyAccount": "SK1002000000001984100526",
+            "vs": "2918700417",
+            "ss": "910",
+            "ks": "0308"
+        }
+    ]
+}

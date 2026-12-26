@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/dbs/fast-out-1.txt",
+    "seen": "2026-12",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\"; the text of its HTML body, the empty lines are fewer. Sender ibanking.alert@dbs.com. The day has no year, so the movement has no date. The reference is masked in the source.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-612.40",
+            "currency": "SGD",
+            "account": "3307",
+            "counterpartyAccount": "5096",
+            "counterpartyName": "Maribank Credit Card",
+            "description": "FAST Interbank Funds Transfer",
+            "bankReference": "20000000000000001111"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+ "AccountId":"4100000001",
+ "Type":"CRDT",
+ "Amount":"6.00",
+ "Currency":"EUR",
+ "PaymentRequestId":"177002",
+ "CardId":"00000000000000000000000000000001",
+ "CardMask":"0162",
+ "CardExpiration":"1020",
+ "AuthNumber":"100001",
+ "Signature":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+ "ResultCode":"3",
+ "Reference":"1234567890"
+}

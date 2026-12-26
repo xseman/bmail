@@ -1,0 +1,21 @@
+{
+    "evidence": "real",
+    "source": "private mailbox",
+    "seen": "2026-12",
+    "notes": "no payer reference line; 'Ucet protistrany' carries the payer's name, not an account",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "25.00",
+            "currency": "EUR",
+            "date": "2026-12-07T09:07:00+01:00",
+            "account": "SK2411000000002612345678",
+            "counterpartyAccount": "1100/000000-2698765432",
+            "counterpartyName": "MRKVICKA JOZEF",
+            "message": "Clenske 12 december",
+            "description": "Platba 1100/000000-2698765432",
+            "balance": "12345.67",
+            "availableBalance": "12345.67"
+        }
+    ]
+}

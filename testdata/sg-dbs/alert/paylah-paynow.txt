@@ -1,0 +1,35 @@
+Transaction Alerts
+Problems viewing this email? Select "always display images".
+
+Transaction Ref: IP179400000000000003
+
+Dear Sir / Madam,
+
+We refer to a PayNow Transfer dated 18 Nov. We are pleased to confirm that the transaction was completed.
+
+Date & Time:
+
+18 Nov 12:15 (SGT)
+
+Amount:
+
+SGD8.80
+
+From:
+
+PayLah! Wallet (Mobile ending 0000)
+
+To:
+
+KXX MXX LXX (Mobile ending 8765)
+
+To view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.
+
+Please call DBS hotline immediately if this was an unauthorised transaction.
+
+Thank you for banking with us.
+
+Yours faithfully
+DBS Bank Ltd
+
+This is an auto-generated message. Please do not reply to this email.

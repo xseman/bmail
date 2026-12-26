@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/hearthlog/hearthlog-module-finance/blob/6da3b49bfe99a38c584a71c0d7f4ae197f538122/test-fixtures/csas-payment.eml",
+    "seen": "2026-11",
+    "notes": "The author wrote the parser after two real mails of 22 November 2026 and made the numbers up. A space stands before the full stop of the first sentence, and a line of the footer below the last label.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1250.50",
+            "currency": "CZK",
+            "date": "2026-11-22T07:11:00+01:00",
+            "account": "1000000005/0800",
+            "counterpartyAccount": "2100000007/0800",
+            "vs": "20260002",
+            "availableBalance": "3749.50"
+        }
+    ]
+}

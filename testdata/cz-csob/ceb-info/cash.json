@@ -1,0 +1,19 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/hotovostna-transakcia.txt",
+    "seen": "2023",
+    "notes": "Cash deposit. The balance has neither thousands nor decimals: \"+11111 CZK\". Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "3300.00",
+            "currency": "CZK",
+            "date": "2023-12-18",
+            "account": "1000000005",
+            "vs": "1122334455",
+            "message": "VS1122334455",
+            "description": "hotovostní transakce",
+            "balance": "11111.00"
+        }
+    ]
+}

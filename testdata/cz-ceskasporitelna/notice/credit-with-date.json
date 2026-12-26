@@ -1,0 +1,19 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/Joey7500/Mobile-Finance-App/blob/75d8f431f2d2d4244edd5fcd7bb5c056efc784c6/core/domain/src/test/kotlin/io/github/joey7500/vaultflow/domain/ingest/PaymentDetailsParserTest.kt",
+    "seen": "2026-11",
+    "notes": "Written by the author after the debit; \"přišla platba\" is not confirmed by any other source, they have \"dorazila platba\". \"Název protiúčtu\" names the payer. VS keeps its leading zeros.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "6500.00",
+            "currency": "CZK",
+            "date": "2026-11-28T08:03:00+01:00",
+            "account": "1000000005/0800",
+            "counterpartyAccount": "2100000007/2010",
+            "counterpartyName": "Jan Novák",
+            "vs": "0001126",
+            "message": "nájem listopad"
+        }
+    ]
+}

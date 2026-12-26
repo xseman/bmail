@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/fio/fixtures/fio-cz/card.eml",
+    "seen": "2026-11",
+    "notes": "Card payment: the merchant is only inside the message, with the day of the purchase and an amount with a decimal dot. No counterparty line. VS 9133 is the bank's mark of a card payment. Names and accounts are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-500.00",
+            "currency": "CZK",
+            "date": "2026-11-08T03:12:00+01:00",
+            "account": "2000000018",
+            "vs": "9133",
+            "message": "Nákup: Vzor espresso bar,  Vzorova 12345,, Hlavni mesto, 170 00, CZE, dne 7.11.2026, částka  500.00 CZK",
+            "description": "Platba kartou",
+            "bankReference": "10000000004",
+            "balance": "51077.67"
+        }
+    ]
+}

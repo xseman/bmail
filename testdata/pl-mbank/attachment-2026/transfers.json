@@ -1,0 +1,43 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/mbank.test.ts",
+    "seen": "2026-10",
+    "notes": "Decoded HTML attachment, the layout in use since 2026-07-15. The author's test builds it from the bank's markup and quotes the rows; accounts, card and handles are replaced here. One mail, three transfers on two accounts. The row without \"Dost.\" states no balance.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-10000.00",
+            "currency": "EUR",
+            "date": "2026-10-04T10:05:00+02:00",
+            "account": "87654321",
+            "counterpartyAccount": "NL12...004321",
+            "counterpartyName": "STICHTING DEGIRO",
+            "message": "WPLATA",
+            "description": "Przelew wych."
+        },
+        {
+            "status": "booked",
+            "amount": "-116.00",
+            "currency": "PLN",
+            "date": "2026-10-04T13:13:00+02:00",
+            "account": "12345678",
+            "counterpartyAccount": "6110...901234",
+            "counterpartyName": "ANNA NOWAK",
+            "message": "PRZELEW ŚRODKÓW",
+            "description": "Przelew wych.",
+            "availableBalance": "214.10"
+        },
+        {
+            "status": "booked",
+            "amount": "8000.21",
+            "currency": "EUR",
+            "date": "2026-10-04T14:40:00+02:00",
+            "account": "87654321",
+            "counterpartyAccount": "LT12...004567",
+            "counterpartyName": "Jan Kowalski",
+            "message": "Sent from Re...",
+            "description": "Przelew przych.",
+            "availableBalance": "8000.21"
+        }
+    ]
+}

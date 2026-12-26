@@ -1,0 +1,23 @@
+From: "Comgate" <payments@comgate.cz>
+Subject: Platba - testovaci-obchod.example - =?utf-8?Q?Zru=C5=A1eno?= - 24010003
+To: "testovaci-obchod.example" <obchod@testovaci-obchod.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Detaily o transakci:
+========================================
+Klient: testovaci-obchod.example
+Plátce: obchod@testovaci-obchod.example
+Částka: 905,00 Kč
+Zrušeno
+
+
+Popis: 24010001
+Datum: 16.1.2024 23:03:24
+ID ComGate: AB12-CD34-EF56
+Variabilní symbol plátce: 900000001
+ID klienta: 24010002
+
+Online platební systém Comgate
+http://www.comgate.cz

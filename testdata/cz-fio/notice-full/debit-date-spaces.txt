@@ -1,0 +1,9 @@
+zůstatek účtu 2000000018 se 1. 9. 2026 v 8:05 snížil o 5 000,00 CZK.
+
+Další parametry
+Typ pohybu: Odchozí platba
+Protistrana: 2100000007/3030
+Variabilní symbol: 08100001
+Uživatelský symbol: Najem skladovych prostor
+
+Aktuální zůstatek: 17 449,23 CZK

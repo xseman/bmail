@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/maribank/card-purchase-1.txt",
+    "seen": "2026-11",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\"; the HTML part of the mail. The tokens in the addresses of images are cut here.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-21.40",
+            "currency": "SGD",
+            "date": "2026-11-26T18:28:00+08:00",
+            "card": "5096",
+            "counterpartyName": "fp*Sample Eats"
+        }
+    ]
+}

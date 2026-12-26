@@ -1,0 +1,16 @@
+{
+    "evidence": "published",
+    "source": "https://www.smbc.co.jp/kojin/mailannai/mailinfo/sample_5.html",
+    "seen": "2026-12",
+    "notes": "The bank prints it as an example, circles stand for the digits of the account, the day and the number of the mail. They are filled in here, and the cells of its table are joined as the parsers of real mails expect them. Subject: 【三井住友銀行】口座出金通知のお知らせ",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-123456",
+            "currency": "JPY",
+            "date": "2026-11-12",
+            "account": "0000001",
+            "description": "カード"
+        }
+    ]
+}

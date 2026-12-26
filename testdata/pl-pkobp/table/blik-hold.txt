@@ -1,0 +1,18 @@
+<figure class="table" style="width:600px;">  <table align="center" border="0" cellpadding="0" cellspacing="0">    <tbody>      <tr>        <td colspan="6">          <span style="font-size:29px;">            <strong>Blokada kwoty na koncie – transakcja BLIK</strong>             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;          </span>        </td>      </tr>      <tr>        <td colspan="6">&nbsp;</td>      </tr>      <tr>        <td colspan="6">          <span style="font-size:15px;">            Dzień dobry,<br>
+ <br>
+ na koncie 12..3456 została utworzona blokada kwoty pod transakcję.<br>
+ <br>
+ Kwota:             <strong>150,00 PLN</strong>             <br>
+ <br>
+ <br>
+ Wypłata BLIK<br>
+ <br>
+ Stan konta po transakcji: +410,00 PLN<br>
+ <br>
+Więcej informacji o tej transakcji znajdziesz w naszej aplikacji mobilnej, serwisie internetowym lub w oddziałach PKO Banku Polskiego.<br>
+ <br>
+ Z pozdrowieniami<br>
+ PKO Bank Polski          </span>           <br>
+ <br>
+           <span style="font-size:10px;">E-mail został wygenerowany automatycznie, prosimy na niego nie odpowiadać.</span>        </td>      </tr>      <tr>        <td colspan="6">          <div>            <span style="font-size:12px;">              <strong>Kontakt z nami</strong>               <br>
+ Nasza infolinia jest dostępna 24/7 pod numerem 800&nbsp;302&nbsp;302.            </span>          </div>        </td>      </tr>    </tbody>  </table></figure>

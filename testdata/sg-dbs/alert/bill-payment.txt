@@ -1,0 +1,26 @@
+Transaction Ref: 20000000000000004444
+
+Dear Customer,
+
+You’ve successfully made a bill payment.
+
+Date and Time: 10 Nov 13:07 (SGT)
+
+Amount: SGD 845.10
+
+From: DBS Multiplier Account (A/C ending 3307)
+
+To: UOB CREDIT CARDS (Ref ending 8812)
+
+If unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.
+
+Thank you for banking with us.
+
+Yours faithfully
+DBS Bank Ltd
+
+This is an auto-generated message. Please do not reply to this email.
+For enquiries, visit our DBS Help & Support Page
+or chat with us on DBS Digibot on our official DBS website.
+
+DBS Bank Ltd Co. Reg. No.: 196800306E April 2022

@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/KT-afk/finance-tracker/blob/2cf7fe792a2965b65094035e7c0a8aa67da2ff25/tests/payment-alerts.test.ts#L50",
+    "seen": "2026-10",
+    "notes": "A test of another parser, \"made-up samples in the real formats\"; the greeting and the lines below the table are from the samples of lunchsync-sg. The time is written in another way than in a PayNow notice. Sender notifications@ocbc.com, subject: NETS QR payment made",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1234.50",
+            "currency": "SGD",
+            "date": "2026-10-18T13:48:00+08:00",
+            "account": "000111",
+            "counterpartyName": "THE MADE UP CAFE",
+            "description": "NETS QR payment"
+        }
+    ]
+}

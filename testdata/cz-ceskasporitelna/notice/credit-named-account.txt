@@ -1,0 +1,22 @@
+Dobrý den, pane Nováku,
+
+na účet Osobní účet - Jan 000000-1000000005/0800 právě dorazila platba ve výši 1 250,50 Kč.
+
+Na účtu je nově k dispozici 10 000,00 Kč.
+
+Vaše Česká spořitelna
+
+Informace o transakci
+
+Datum a čas platby: 13. 12. 2026 19:23
+Směr platby: příchozí
+Číslo účtu: 000000-1000000005/0800
+
+Číslo účtu protistrany: 000000-2100000007/2010
+
+Částka v měně transakce: 1 250,50 Kč
+Částka v měně účtu: 1 250,50 Kč
+
+Konstantní symbol: 0
+
+Zpráva pro příjemce: Test platby

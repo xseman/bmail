@@ -1,0 +1,80 @@
+{
+    "evidence": "real",
+    "source": "https://registry.npmjs.org/csob-email-parser/-/csob-email-parser-1.0.0.tgz",
+    "seen": "2021-03",
+    "notes": "fixtures/constants.ts in the npm package, its repository is gone. The only English ČSOB mail found: a decimal dot and a comma in thousands. Five transactions, and the balances do not follow each other in the printed order (10,582.66 + 256 = 10,838.66 is the second then the first), so a parser must not demand it. The author replaced accounts and dates; accounts and the name of the owner are replaced again. Delivery headers are removed.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "256.00",
+            "currency": "CZK",
+            "date": "2021-01-01",
+            "account": "1000000005",
+            "counterpartyAccount": "2100000007/0100",
+            "counterpartyName": "Zásilkovna s.r.o.",
+            "vs": "0000004549",
+            "ss": "0311131409",
+            "message": "Zásilkovna s.r.o., VZOR, Inc.",
+            "description": "Incoming payment",
+            "balance": "10838.66"
+        },
+        {
+            "status": "booked",
+            "amount": "2192.00",
+            "currency": "CZK",
+            "date": "2021-01-01",
+            "account": "1000000005",
+            "counterpartyAccount": "2100000007/0100",
+            "counterpartyName": "Direct Parcel Distri",
+            "vs": "4617",
+            "ss": "2",
+            "ks": "558",
+            "message": "13955035019810",
+            "description": "Incoming payment",
+            "balance": "10582.66"
+        },
+        {
+            "status": "booked",
+            "amount": "320.00",
+            "currency": "CZK",
+            "date": "2021-01-01",
+            "account": "1000000005",
+            "counterpartyAccount": "2100000007/0100",
+            "counterpartyName": "Zásilkovna s.r.o.",
+            "vs": "0000004495",
+            "ss": "0311131409",
+            "message": "Zásilkovna s.r.o., VZOR, Inc.",
+            "description": "Incoming payment",
+            "balance": "10158.66"
+        },
+        {
+            "status": "booked",
+            "amount": "742.00",
+            "currency": "CZK",
+            "date": "2021-01-01",
+            "account": "1000000005",
+            "counterpartyAccount": "2100000007/0100",
+            "counterpartyName": "Zásilkovna s.r.o.",
+            "vs": "0000004518",
+            "ss": "0311131409",
+            "message": "Zásilkovna s.r.o., VZOR, Inc.",
+            "description": "Incoming payment",
+            "balance": "10900.66"
+        },
+        {
+            "status": "booked",
+            "amount": "1838.00",
+            "currency": "CZK",
+            "date": "2021-01-01",
+            "account": "1000000005",
+            "counterpartyAccount": "2100000007/0100",
+            "counterpartyName": "Direct Parcel Distri",
+            "vs": "4630",
+            "ss": "2",
+            "ks": "558",
+            "message": "13955035019814",
+            "description": "Incoming payment",
+            "balance": "10390.66"
+        }
+    ]
+}

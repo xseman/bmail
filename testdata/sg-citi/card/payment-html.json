@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L74",
+    "seen": "2026-10",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up; the text of its HTML body. The labels differ from the text/plain part. Sender alerts@citibank.com.sg, subject: Citi Alerts - Credit Card/Ready Credit Transaction",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-69.00",
+            "currency": "SGD",
+            "date": "2026-10-10T15:02:46+08:00",
+            "card": "XXXX-XXXX-XXXX-3333",
+            "counterpartyName": "EXAMPLE STORE SINGAPORE SGP"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/airbank/fixtures/airbank/incoming.eml",
+    "seen": "2026-11",
+    "notes": "Trap: credit with a name over four lines that finishes the heading and writes a symbol and a date below it. The name ends above the amount, so the account is the one of the bank. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1.00",
+            "currency": "CZK",
+            "date": "2026-11-10",
+            "account": "1000000005/3030",
+            "counterpartyAccount": "2100000007/2010",
+            "counterpartyName": "A číslo 9/0800\nVariabilní symbol: 777\nDatum zaúčtování: 1.1.2020\nB",
+            "vs": "1337",
+            "description": "Příchozí úhrada",
+            "bankReference": "100000000001",
+            "availableBalance": "512.30"
+        }
+    ]
+}

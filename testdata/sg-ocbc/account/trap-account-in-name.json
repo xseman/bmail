@@ -1,0 +1,20 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L390",
+    "seen": "2026-05",
+    "notes": "Trap: the name of the other side holds an account and a bank. The last ones on the line are those of the bank. The rest is transfer-request.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-1400.00",
+            "currency": "SGD",
+            "date": "2026-05-16T12:00:00+08:00",
+            "account": "123456",
+            "counterpartyAccount": "999999",
+            "counterpartyName": "A (-111111) at B",
+            "counterpartyBank": "EXAMPLE BANK LTD",
+            "description": "request",
+            "bankReference": "0000000000000003"
+        }
+    ]
+}

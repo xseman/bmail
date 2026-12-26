@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/thelogicmatrix/actual-mail/blob/513083bb0bb357c821e7d513789c7cd36921f84d/test/fixtures/uob-sg/fast-status.txt",
+    "seen": "2026-08",
+    "notes": "Text extracted from the HTML body, line breaks are lost in the source; values replaced by the author. The mail states no sum, so it is not a notice that can be read.",
+    "error": "unknown format"
+}

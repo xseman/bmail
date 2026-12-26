@@ -1,0 +1,20 @@
+Dobrý den, pane Nováku,
+
+na účet VZOR NETWORKS 1000000005/0800 právě dorazila platba ve výši 10,00 Kč.
+
+Na účtu je nově k dispozici x xxx xxx,xx Kč (včetně kontokorentu x xxx xxx,xx Kč).
+
+Vaše Česká spořitelna
+
+Informace o transakci
+
+Směr platby: příchozí
+Číslo účtu: 1000000005/0800
+
+Číslo účtu protistrany: 2100000007/2010
+
+Částka v měně transakce: 10,00 Kč
+Částka v měně účtu: 10,00 Kč
+
+Variabilní symbol: 123456789
+Konstantní symbol: 0

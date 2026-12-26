@@ -1,0 +1,16 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/RentoYabuki06/automatic-kakeibo-app/blob/c990e710ae1428f327f78e853a66781ee0162c58/gas/Code.gs#L210",
+    "seen": "2026-11",
+    "notes": "A comment of another parser says that a refund comes with a minus and shows its sum. The rest is the text of a purchase, the word for the kind of the movement is a guess. Sender statement@vpass.ne.jp, subject: ご利用のお知らせ【三井住友カード】",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "24200",
+            "currency": "JPY",
+            "date": "2026-01-02T12:34:00+09:00",
+            "counterpartyName": "テスト商店",
+            "description": "返品"
+        }
+    ]
+}

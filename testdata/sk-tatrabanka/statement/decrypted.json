@@ -1,0 +1,48 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka-statement/desifrovany-vypis.txt",
+    "seen": "2019-03",
+    "notes": "Merchant statement, the text inside the PGP message; the encrypted mail is not here because it needs the merchant's key. The source reads the windows-1250 header as latin1, here it is decoded right. The date is \"Dátum zúčtovania\"; the transaction day and time are in the next columns (85250 is 08:52:50). amount is before the fee in the \"Provízia\" column. account joins the last two columns. Accounts and VS are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "13.37",
+            "currency": "EUR",
+            "date": "2019-03-15",
+            "account": "2600000003/1100",
+            "card": "************1234",
+            "vs": "4000000001",
+            "description": "Predaj"
+        },
+        {
+            "status": "booked",
+            "amount": "15.00",
+            "currency": "EUR",
+            "date": "2019-03-15",
+            "account": "2600000003/1100",
+            "card": "************1234",
+            "vs": "9000000001",
+            "description": "Predaj"
+        },
+        {
+            "status": "booked",
+            "amount": "59.90",
+            "currency": "EUR",
+            "date": "2019-03-15",
+            "account": "2600000118/1100",
+            "card": "************1234",
+            "vs": "9100000001",
+            "description": "Predaj"
+        },
+        {
+            "status": "booked",
+            "amount": "34.90",
+            "currency": "EUR",
+            "date": "2019-03-15",
+            "account": "2600000206/1100",
+            "card": "************1234",
+            "vs": "9100000002",
+            "description": "Predaj"
+        }
+    ]
+}

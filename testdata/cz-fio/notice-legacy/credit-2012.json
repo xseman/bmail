@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Progressbar/transactions/blob/25c292e25c2c037ee9ae13f62148169d746e5e88/prijem.eml",
+    "seen": "2012-10",
+    "notes": "Text of a mail from 17.10.2012, forwarded by hand; subject \"Fio banka - prijem na konte\". VS, SS and KS are empty. Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "20.00",
+            "account": "2000000018",
+            "counterpartyAccount": "520700-2100000007/8360",
+            "message": "VZORtest",
+            "balance": "1703.36"
+        }
+    ]
+}

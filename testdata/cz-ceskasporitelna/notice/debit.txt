@@ -1,0 +1,14 @@
+Dobrý den, pane Nováku,
+z účtu 1000000005/0800 odešla platba ve výši 11 490,00 Kč.
+Na účtu zůstává k dispozici XXXX.
+Vaše Česká spořitelna
+Informace o transakci
+Směr platby: odchozí
+Z účtu: 1000000005/0800
+Na účet: 2100000007/0800
+Částka v měně transakce: 11 490,00 Kč
+Částka v měně účtu: 11 490,00 Kč
+Variabilní symbol: 20260001
+Konstantní symbol: 0000
+Specifický symbol: 0000000000
+Zpráva pro příjemce: AV:2600001

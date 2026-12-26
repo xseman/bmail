@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/aniruddha-adhikary/dbs-transaction-email-parser/blob/273a9c14a9fd3a23616e90ed2f18c60a430c88d1/tests/templates/transaction/transfer-out-credit-card.txt",
+    "seen": "2021",
+    "notes": "A test of another parser. Numbers and names are replaced. The day has no year, so the movement has no date. Thousands without a separator.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1327.44",
+            "currency": "SGD",
+            "account": "0000",
+            "counterpartyName": "DBS/POSB card ending  1111",
+            "description": "Bill Payment",
+            "bankReference": "20000000001"
+        }
+    ]
+}

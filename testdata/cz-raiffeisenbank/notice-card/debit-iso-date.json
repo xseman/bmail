@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myucto/issues/234",
+    "seen": "2026-10",
+    "notes": "An excerpt posted by a user: the mail also has a line \"Debetní karta\". The bank prints the time three times and in ISO form.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1000.00",
+            "currency": "CZK",
+            "date": "2026-10-20T14:23:00+02:00",
+            "description": "Platba kartou",
+            "availableBalance": "25944.42"
+        }
+    ]
+}

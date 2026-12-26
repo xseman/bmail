@@ -1,0 +1,14 @@
+Dobrý den,
+
+dne 16.11.2026 jsme přijali následující příkaz.
+
+*Parametry příkazu*
+Typ příkazu Okamžitý příkaz k úhradě
+Účet 000000-1000000005/0300
+Účet protistrany 000000-2200000004/0800
+Částka -250,00 CZK
+Datum splatnosti 16.11.2026
+Variabilní symbol 4321
+
+Přejeme příjemný den.
+Vaše ČSOB

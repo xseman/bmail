@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka-cardpay/hmac-comfortpay-fail.txt",
+    "seen": "2016",
+    "notes": "Refused payment. TIMESTAMP is UTC. HMAC and ECDSA are made up by the author of the test and do not verify.",
+    "transactions": [
+        {
+            "status": "rejected",
+            "amount": "140.92",
+            "currency": "EUR",
+            "date": "2016-11-24T18:05:55+01:00",
+            "card": "************1111",
+            "vs": "5555534283",
+            "bankReference": "11224444"
+        }
+    ]
+}

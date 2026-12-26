@@ -1,0 +1,8 @@
+the balance of account 2000000018 has decreased by EUR 5,000.00 on 9/1/2026 at 8:05.
+
+Additional details
+Counterparty: 2100000007/3030
+Variable symbol: 08100001
+Constant symbol: 0308
+
+Current balance: EUR 17,449.23

@@ -1,0 +1,17 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/delishad21/fortuna/blob/2a8a92091eca7d9d7c741466e4a28fe9d517d896/services/data-service/src/modules/email-ingest/fixtures/uob/reversal-1.txt",
+    "seen": "2026-10",
+    "notes": "A test of another parser, \"real layouts with made-up merchants, amounts, references and card numbers\". Sender unialerts@uobgroup.com. The currency stands behind the sum. The time is not that of the purchase: both samples of the source have the minute in which the mail was sent. Subject: Your transaction has been reversed",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "14.70",
+            "currency": "SGD",
+            "date": "2026-10-29T20:20:00+08:00",
+            "card": "4444",
+            "counterpartyName": "Grab* A-SAMPLE0001",
+            "description": "reversed"
+        }
+    ]
+}

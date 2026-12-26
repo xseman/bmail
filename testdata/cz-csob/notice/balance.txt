@@ -1,0 +1,19 @@
+Dobrý den,
+dne 14.11.2026 10:00:10 je na Vašem účtu číslo 1000000005 následující zůstatek.
+Detail
+Účet
+1000000005/0300
+Aktuální zůstatek
++2 749,50 CZK
+Disponibilní zůstatek
++52 749,50 CZK
+dne 14.11.2026 10:00:22 je na Vašem účtu číslo 1000000101 následující zůstatek.
+Detail
+Účet
+1000000101/0300
+Aktuální zůstatek
+-1 000,00 CZK
+Disponibilní zůstatek
++0,00 CZK
+Přejeme příjemný den.
+Vaše ČSOB

@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/pko.test.ts",
+    "seen": "2026-10",
+    "notes": "Decoded HTML body, sender powiadomienia@pkobp.pl. The author's test keeps the bank's markup and replaces the values. The mail prints no date, the parser has to take it from the Date header, which the source does not show. Layout until December 2026.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-1300.00",
+            "currency": "PLN",
+            "account": "12..3456",
+            "counterpartyName": "POKOJ",
+            "message": "ANNA NOWAK / CZYNSZ / PAZDZIERNIK 2026",
+            "description": "Przelew z konta",
+            "balance": "19.13"
+        }
+    ]
+}

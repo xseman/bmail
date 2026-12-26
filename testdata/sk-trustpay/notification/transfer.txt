@@ -1,0 +1,12 @@
+{
+ "AccountId":4100000001,
+ "Type":"CRDT",
+ "Amount":6.00,
+ "Currency":"EUR",
+ "Reference":"1234567890",
+ "ResultCode":0,
+ "PaymentId":"177001",
+ "Signature":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+ "CounterAccount":"SK6299520000002100000017",
+ "CounterAccountName":"TestAccount"
+}

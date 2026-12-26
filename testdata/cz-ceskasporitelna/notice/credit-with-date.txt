@@ -1,0 +1,11 @@
+Dobrý den,
+na účet 1000000005/0800 přišla platba ve výši 6 500,00 Kč.
+Informace o transakci
+Datum a čas platby: 28. 11. 2026 08:03
+Směr platby: příchozí
+Z účtu: 2100000007/2010
+Název protiúčtu: Jan Novák
+Na účet: 1000000005/0800
+Variabilní symbol: 0001126
+Specifický symbol: 0
+Zpráva pro příjemce: nájem listopad

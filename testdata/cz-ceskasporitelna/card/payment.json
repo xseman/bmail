@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/Joey7500/Mobile-Finance-App/blob/75d8f431f2d2d4244edd5fcd7bb5c056efc784c6/core/domain/src/test/kotlin/io/github/joey7500/vaultflow/domain/ingest/PaymentDetailsParserTest.kt",
+    "seen": "2026-11",
+    "notes": "The author copied the wording from real mails and made the numbers up. A user posted the same sentence in myucto issue 282. The text says neither a direction nor a sign; a card payment is a debit. Pending: it confirms the payment by card, not its booking. The card is its last four digits. Subject: Platba kartou u <merchant>.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-356.00",
+            "currency": "CZK",
+            "date": "2026-11-20",
+            "account": "1000000005",
+            "card": "1111",
+            "counterpartyName": "VZORSPORT s.r.o.",
+            "availableBalance": "18204.50"
+        }
+    ]
+}

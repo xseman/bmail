@@ -1,0 +1,90 @@
+Date: Fri, 12 Mar 2021 04:53:25 +0100 (CET)
+From: CSOB Notification <notification@csob.cz>
+To: platby@example.com
+Message-ID: <1.1.1@example.com>
+Subject: CEB Info: Payment posted
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Client,
+
+On 1.1.2021, Incoming payment was posted on account 1000000005.
+
+Agreement name: VZOR, Inc.
+Agreement number: 1000000005
+Agreement owner: VZOR, Inc.
+Account: 1000000005, CZK, VZOR, Inc.
+Amount: +256.00 CZK
+From account: 2100000007/0100
+Counterparty name: Z=C3=A1silkovna s.r.o.
+Variable code: 0000004549
+Specific code: 0311131409
+Message to beneficiary: Z=C3=A1silkovna s.r.o., VZOR, Inc.
+
+Account balance after the transaction has been posted: +10,838.66 CZK.
+
+On 1.1.2021, Incoming payment was posted on account 1000000005.
+
+Agreement name: VZOR, Inc.
+Agreement number: 1000000005
+Agreement owner: VZOR, Inc.
+Account: 1000000005, CZK, VZOR, Inc.
+Amount: +2,192.00 CZK
+From account: 2100000007/0100
+Counterparty name: Direct Parcel Distri
+Variable code: 4617
+Constant code: 558
+Specific code: 2
+Message to beneficiary: 13955035019810
+
+Account balance after the transaction has been posted: +10,582.66 CZK.
+
+On 1.1.2021, Incoming payment was posted on account 1000000005.
+
+Agreement name: VZOR, Inc.
+Agreement number: 1000000005
+Agreement owner: VZOR, Inc.
+Account: 1000000005, CZK, VZOR, Inc.
+Amount: +320.00 CZK
+From account: 2100000007/0100
+Counterparty name: Z=C3=A1silkovna s.r.o.
+Variable code: 0000004495
+Specific code: 0311131409
+Message to beneficiary: Z=C3=A1silkovna s.r.o., VZOR, Inc.
+
+Account balance after the transaction has been posted: +10,158.66 CZK.
+
+On 1.1.2021, Incoming payment was posted on account 1000000005.
+
+Agreement name: VZOR, Inc.
+Agreement number: 1000000005
+Agreement owner: VZOR, Inc.
+Account: 1000000005, CZK, VZOR, Inc.
+Amount: +742.00 CZK
+From account: 2100000007/0100
+Counterparty name: Z=C3=A1silkovna s.r.o.
+Variable code: 0000004518
+Specific code: 0311131409
+Message to beneficiary: Z=C3=A1silkovna s.r.o., VZOR, Inc.
+
+Account balance after the transaction has been posted: +10,900.66 CZK.
+
+On 1.1.2021, Incoming payment was posted on account 1000000005.
+
+Agreement name: VZOR, Inc.
+Agreement number: 1000000005
+Agreement owner: VZOR, Inc.
+Account: 1000000005, CZK, VZOR, Inc.
+Amount: +1,838.00 CZK
+From account: 2100000007/0100
+Counterparty name: Direct Parcel Distri
+Variable code: 4630
+Constant code: 558
+Specific code: 2
+Message to beneficiary: 13955035019814
+
+Account balance after the transaction has been posted: +10,390.66 CZK.
+
+Best regards,
+Your =C4=8CSOB

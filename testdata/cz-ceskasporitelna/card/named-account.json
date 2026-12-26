@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/vichpetr/rodinne-finance/blob/1f12d7530ba887a1588698bf6bd369a9f3979a08/apps/web/test/statements/fixtures.ts#L1867-L1873",
+    "seen": "2026-12",
+    "notes": "The account has the name its owner gave it, and a space stands before both full stops. The source replaced the values.",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-1419.00",
+            "currency": "CZK",
+            "date": "2026-12-16",
+            "account": "000000-1000000005",
+            "card": "0001",
+            "counterpartyName": "TESTOVACI.SLUZBA.COM",
+            "availableBalance": "3304.80"
+        }
+    ]
+}

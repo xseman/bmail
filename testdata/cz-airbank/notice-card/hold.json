@@ -1,0 +1,20 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/vichpetr/rodinne-finance/blob/1f12d7530ba887a1588698bf6bd369a9f3979a08/apps/web/test/statements/fixtures.ts#L1143-L1155",
+    "seen": "2026-11",
+    "notes": "Fixture of a parser with placeholder values. Pending: the bank says \"nezaúčtováno\" itself. \"Datum provedení\" stands in place of \"Datum zaúčtování\".",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-123.45",
+            "currency": "CZK",
+            "date": "2026-11-07",
+            "account": "000000-1000000005/3030",
+            "card": "400000******0001",
+            "counterpartyName": "TESTOVACI OBCHOD, Brno 1, 000",
+            "description": "Platba kartou (nezaúčtováno)",
+            "bankReference": "900000000001",
+            "availableBalance": "876.55"
+        }
+    ]
+}

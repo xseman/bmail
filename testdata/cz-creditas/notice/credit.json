@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/radekhulan/myinvoice/blob/7f21325a606f70a224884589092cd10e50781c5d/api/tests/Unit/Bank/CreditasBankEmailNoticeParserTest.php#L51-L61",
+    "seen": "2026-06",
+    "notes": "Three values run into one line, divided by \" - \". Accounts, names and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "23000.00",
+            "currency": "CZK",
+            "date": "2026-06-23T18:41:00+02:00",
+            "account": "1000000005/2250",
+            "counterpartyAccount": "1900000007/0800",
+            "description": "Příchozí úhrada",
+            "availableBalance": "96163.53"
+        }
+    ]
+}

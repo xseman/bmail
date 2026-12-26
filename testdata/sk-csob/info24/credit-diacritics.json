@@ -1,0 +1,20 @@
+{
+    "evidence": "inferred",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-sk/sepa-platba-diakritika.txt",
+    "seen": "2019",
+    "notes": "No account of the other side, no balance, a message on two lines. tomaj keeps only its first line. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "1150.50",
+            "currency": "EUR",
+            "date": "2019-09-06",
+            "account": "SK2975000000003000000004",
+            "counterpartyName": "VZORÁČEK Ján č. účtu",
+            "vs": "200000001",
+            "ks": "0308",
+            "reference": "/VS200000001/KS0308",
+            "message": "Platba za služby č. ščřžýáíéúô\nĎalší riadok s diakritikou"
+        }
+    ]
+}

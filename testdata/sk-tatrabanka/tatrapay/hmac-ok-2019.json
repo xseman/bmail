@@ -1,0 +1,18 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/remp2020/crm-payments-module/blob/2a22d7ac313be95db44636a9f8a8cc3bf99a2fdb/docs/tatrabanka_simple.eml",
+    "seen": "2019-12",
+    "notes": "A whole mail. SS and CS (the constant symbol) are only in the TatraPay mail and a successful CardPay mail has AC, so this is TatraPay, although the source files it under CardPay. Booked as in the manual 4.0. TIMESTAMP is UTC, the mail came 42 minutes after it. The source shows the sender as example.com, the domain is put back from its mail matcher. Symbols are synthetic, HMAC does not verify.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "34.90",
+            "currency": "EUR",
+            "date": "2019-12-11T07:00:00+01:00",
+            "vs": "9900000001",
+            "ss": "123",
+            "ks": "0308",
+            "bankReference": "40000001"
+        }
+    ]
+}

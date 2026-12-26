@@ -1,0 +1,10 @@
+Guten Tag,
+
+auf dem Konto *1234 wurden folgende Umsätze verbucht:
+
+Mustermann.: -1,00 EUR
+
+Neuer Saldo: 614,93 EUR
+
+Mit freundlichen Grüßen
+Ihre Sparkasse

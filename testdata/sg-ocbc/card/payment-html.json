@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/shyamsundar2007/lunchsync-sg/blob/e056b6b20f9ba026747aceb242df5718b880c833/tests/test_card_alerts.py#L116",
+    "seen": "2026-02",
+    "notes": "A test of another parser, \"same shapes as the banks' real alerts\", values made up. A merchant with full stops. Sender noreply@notify.ocbc.com, subject: Card Transaction Alert",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "-50.00",
+            "currency": "SGD",
+            "date": "2026-02-19T19:27:00+08:00",
+            "card": "5555",
+            "counterpartyName": "Example Pte. Ltd. SG SGP"
+        }
+    ]
+}

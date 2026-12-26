@@ -1,0 +1,16 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/aniruddha-adhikary/dbs-transaction-email-parser/blob/273a9c14a9fd3a23616e90ed2f18c60a430c88d1/tests/templates/transaction/transfer-out-paylah.html",
+    "seen": "2021",
+    "notes": "A test of another parser. Numbers and names are replaced. Text of the HTML body. The day has no year, so the movement has no date. The own side is a wallet with a phone number, so the movement has no account.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "-88.00",
+            "currency": "SGD",
+            "counterpartyName": "TEST PTE. LTD.",
+            "description": "PayLah! Google Pay UEN",
+            "bankReference": "IPS00000000000000001"
+        }
+    ]
+}

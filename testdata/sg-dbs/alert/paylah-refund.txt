@@ -1,0 +1,8 @@
+Transaction Ref: 260000000001MC000001
+Dear Sir/Madam,
+We refer to your PayLah! refund transaction below and are pleased to confirm that the transaction was completed.
+Date & Time: 14 Sep00:00 (SGT)
+Amount: SGD 0.10
+From: TEST LTD
+To: PayLah! Wallet (Mobile ending 0000)
+To view your transactions, login to your PayLah! Wallet.

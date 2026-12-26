@@ -1,0 +1,12 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/tatrabanka-cardpay/vysledok-proza.txt",
+    "seen": "2015",
+    "notes": "The old SIGN form behind the word \"Vysledok:\". No amount in the mail, the merchant finds the order by VS. Pending: the bank authorised a card payment, settlement comes later. The symbols are synthetic, SIGN does not verify.",
+    "transactions": [
+        {
+            "status": "pending",
+            "vs": "2015000002"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/tomaj/bank-mails-parser/blob/cc9a6ca87e88bb3eaf2beea2c809c99501dd491f/tests/fixtures/csob-cz/zahranicna-platba.txt",
+    "seen": "2023",
+    "notes": "Foreign payment: IBAN, BIC, an address on three lines, the number of the transaction and the purpose, which goes to message. tomaj takes the last number of the purpose for VS. Names, accounts and symbols are synthetic.",
+    "transactions": [
+        {
+            "status": "booked",
+            "amount": "3300.00",
+            "currency": "CZK",
+            "date": "2023-12-05",
+            "account": "1000000005",
+            "counterpartyAccount": "SK2411000000002700000019",
+            "counterpartyName": "VZOR PETER",
+            "counterpartyBank": "TATRSKBX",
+            "reference": "VI98765432100",
+            "message": "VZOR PETER BRATISLAVA SLOVENSKO 6860000001",
+            "description": "zahraniční transakce",
+            "bankReference": "4012345678",
+            "balance": "12345678.90"
+        }
+    ]
+}

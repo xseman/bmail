@@ -1,0 +1,17 @@
+{
+    "evidence": "published",
+    "source": "https://doc.finby.eu/",
+    "seen": "2026",
+    "notes": "card payment, authorised: no other mail follows; ids and the signature are replaced",
+    "transactions": [
+        {
+            "status": "pending",
+            "amount": "6.00",
+            "currency": "EUR",
+            "account": "4100000001",
+            "card": "0162",
+            "reference": "1234567890",
+            "bankReference": "177002"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/HolyWalley/money/blob/ea9ed40e635f42b176b827fc5954472d531f0432/src/lib/bank-import/mbank.test.ts",
+    "seen": "2026-10",
+    "notes": "Decoded HTML attachment, the layout in use since 2026-07-15. The author's test builds it from the bank's markup and quotes the rows; accounts, card and handles are replaced here. A refused and an authorised card payment in one mail. The rows name the card, not the account, and are written without diacritics except for the reason of the refusal.",
+    "transactions": [
+        {
+            "status": "rejected",
+            "amount": "-1346.84",
+            "currency": "PLN",
+            "date": "2026-10-04T12:00:00+02:00",
+            "card": "5575***1234",
+            "counterpartyName": "REVOLUT**1234* VILNIUS",
+            "description": "Odmowa autoryzacji",
+            "availableBalance": "98.10"
+        },
+        {
+            "status": "pending",
+            "amount": "-36.53",
+            "currency": "PLN",
+            "date": "2026-10-04T18:02:00+02:00",
+            "card": "5575***1234",
+            "counterpartyName": "LIDL SIERAKOWSKIEGO WARSZAWA",
+            "description": "Autoryzacja karty",
+            "availableBalance": "61.57"
+        }
+    ]
+}

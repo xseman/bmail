@@ -1,0 +1,7 @@
+{
+    "evidence": "real",
+    "source": "https://github.com/landsman/bank-java/blob/4e954b2570f88770eea570802cb7ef96ab781123/modules/bank-notifications/src/banks/cz/kb/fixtures/kb-cz/deposit-protection-notice.eml",
+    "seen": "2026-11",
+    "notes": "Service message from the same sender, no movement. The HTML is reduced to its tags and text.",
+    "error": "unknown format"
+}
