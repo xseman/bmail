@@ -8,6 +8,8 @@ bank, language or format.
 | ---------------------- | ------------------------------------------------------------------ |
 | `<bank>.go`            | one bank, `cz_fio.go`: senders, marks and the layouts that `layout.go` reads |
 | `docs/spec.md`         | the common model and message grammar every parser implements       |
+| `docs/design.md`       | how the engine reads a mail, in diagrams                           |
+| `docs/banks/README.md` | every format with its evidence; a new format gets a row here, a new bank also in `README.md` |
 | `docs/banks/<bank>.md` | one bank: how to switch notices on, senders, formats, sources      |
 | `docs/watch.md`        | bank documents to follow for changes, with the edition last read; update it with the bank's page |
 | `docs/research/`       | what other implementations and standards do                        |

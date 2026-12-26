@@ -18,7 +18,8 @@ Reading a mail ends in one of five ways. The caller must be able to tell them ap
 | unknown format | the bank is known, no format fits: an advert, a notice nobody described yet, a changed text       |
 | broken notice  | the format fits and a field it always has cannot be read; no partial movement is returned        |
 
-An unknown format or a broken notice is for a person to look at. It is never reported as "no movement".
+An unknown format or a broken notice is for a person to look at. It is never reported as "no movement". In Go an unknown
+sender is `bmail.ErrUnknownSender`, so that a program which reads a whole mailbox can skip it.
 
 ## Movement
 
@@ -182,6 +183,26 @@ bank wrote the mail is for the caller to check, who has the original bytes and t
    own server: then the bank's server delivered the mail.
 3. `account` is yours. A client of the same bank can resend a genuine notice of their own account, and its signature stays valid.
 4. The notice was not processed before, see the key in [Movement](#movement).
+5. The amount and the currency fit: `vs` is written by the payer.
+
+The first check in Go:
+
+```go
+// signedByBank says whether the bank in From wrote the mail. It asks DNS, so
+// repeat it later before you throw a mail away.
+func signedByBank(mail []byte, from string) bool {
+	signatures, err := dkim.Verify(bytes.NewReader(mail)) // github.com/emersion/go-msgauth/dkim
+	if err != nil {
+		return false
+	}
+
+	domain := strings.ToLower(from[strings.LastIndex(from, "@")+1:])
+
+	return slices.ContainsFunc(signatures, func(signature *dkim.Verification) bool {
+		return signature.Err == nil && strings.HasSuffix("."+domain, "."+strings.ToLower(signature.Domain))
+	})
+}
+```
 
 The gateways of Tatra banka sign their line too (`HMAC`, `ECDSA`, `SIGN`). The signature is not part of the model; a merchant verifies it over
 the text of the mail as the bank's manual says.
